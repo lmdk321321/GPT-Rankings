@@ -43,12 +43,12 @@
 
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **001** | **iAgent** | `0.4×` | 100% | 真实 | 97% | Plus/Pro 号池 | [https://ai.iagent.dev/](https://ai.iagent.dev/) |
-| **002** | **StarLink API** | `0.35×` | 98% | 真实 | 92% | Pro 号池 | [https://sub.chancexj.com](https://sub.chancexj.com) |
-| **003** | **API Station** | `0.18×` | 98% | 真实 | 96% | Pro 号池 | [https://share-codex.top/](https://share-codex.top/) |
-| **004** | **PuLuAI** | `0.35×` | 98% | 真实 | 91% | Plus/Pro 号池 | [https://www.puluai.com](https://www.puluai.com) |
-| **005** | **云间API** | `0.35×` | 98% | 真实 | 89% | Plus/Pro 号池 | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
-| **006** | **RunAPI** | `0.5×` | 98% | 真实 | 90% | Plus 号池 | [https://runapi.host](https://runapi.host) |
+| **001** | **iAgent** | `0.4×` | 100% | 真实 | 97% | Plus/Pro 100-500号池 | [https://ai.iagent.dev/](https://ai.iagent.dev/) |
+| **002** | **StarLink API** | `0.35×` | 98% | 真实 | 92% | Pro 100-500 号池 | [https://sub.chancexj.com](https://sub.chancexj.com) |
+| **003** | **API Station** | `0.18×` | 98% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
+| **004** | **PuLuAI** | `0.35×` | 98% | 真实 | 91% | Plus/Pro 100-500号池 | [https://www.puluai.com](https://www.puluai.com) |
+| **005** | **云间API** | `0.35×` | 98% | 真实 | 89% | Plus/Pro 100-500号池 | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
+| **006** | **RunAPI** | `0.5×` | 98% | 真实 | 90% | Plus 100-500号池 | [https://runapi.host](https://runapi.host) |
 
 </details>
 
@@ -60,23 +60,23 @@
 
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **007** | **NovaMesh AI** | `0.664×` | 97% | 真实 | 89% | Plus/Pro 号池 | [https://panel.model-port.xyz](https://panel.model-port.xyz) |
-| **008** | **Sunrouter** | `0.66×` | 97% | 真实 | 86% | Plus/Pro 号池 | [https://uxde.de](https://uxde.de) |
-| **009** | **APINebula** | `0.39×` | 97% | 真实 | 91% | Plus/Pro 号池 | [https://apinebula.ai](https://apinebula.ai) |
-| **010** | **维塔斯 AI** | `1×` | 97% | 真实 | 94% | Pro 号池 | [https://aiwts.com](https://aiwts.com) |
-| **011** | **SSSAICode** | `0.4×` | 97% | 真实 | 81% | Pro 号池 | [https://sssaiapi.com](https://sssaiapi.com) |
-| **012** | **Giao** | `0.45×` | 97% | 真实 | 80% | Pro 号池 | [https://giaolink.com](https://giaolink.com) |
-| **013** | **Lever AI** | `0.35×` | 97% | 真实 | 91% | Plus/Pro 号池 | [https://leverai.net](https://leverai.net) |
-| **014** | **叮咚鸡** | `0.8×` | 96% | 真实 | 89% | Plus/Pro 号池 | [https://api.nionio2026.xyz](https://api.nionio2026.xyz) |
-| **015** | **OmniaKey** | `0.76×` | 96% | 真实 | 89% | Plus/Pro 号池 | [https://omniakey.com](https://omniakey.com) |
-| **016** | **RouteEasy** | `0.3×` | 96% | 真实 | 95% | Plus/Pro 号池 | [https://api.routeeasy.ai](https://api.routeeasy.ai) |
+| **007** | **NovaMesh AI** | `0.664×` | 97% | 真实 | 89% | Plus/Pro 100-200号池 | [https://panel.model-port.xyz](https://panel.model-port.xyz) |
+| **008** | **Sunrouter** | `0.66×` | 97% | 真实 | 86% | Plus/Pro 100-500号池 | [https://uxde.de](https://uxde.de) |
+| **009** | **APINebula** | `0.39×` | 97% | 真实 | 91% | Plus/Pro 100-500号池 | [https://apinebula.ai](https://apinebula.ai) |
+| **010** | **维塔斯 AI** | `1×` | 97% | 真实 | 94% | Pro 100-500号池 | [https://aiwts.com](https://aiwts.com) |
+| **011** | **SSSAICode** | `0.4×` | 97% | 真实 | 81% | Pro 100-200号池 | [https://sssaiapi.com](https://sssaiapi.com) |
+| **012** | **Giao** | `0.45×` | 97% | 真实 | 80% | Pro 100-500号池 | [https://giaolink.com](https://giaolink.com) |
+| **013** | **Lever AI** | `0.35×` | 97% | 真实 | 91% | Plus/Pro 100-200号池 | [https://leverai.net](https://leverai.net) |
+| **014** | **叮咚鸡** | `0.8×` | 96% | 真实 | 89% | Plus/Pro 100-200号池 | [https://api.nionio2026.xyz](https://api.nionio2026.xyz) |
+| **015** | **OmniaKey** | `0.76×` | 96% | 真实 | 89% | Plus/Pro 100-500号池 | [https://omniakey.com](https://omniakey.com) |
+| **016** | **RouteEasy** | `0.3×` | 96% | 真实 | 95% | Plus/Pro 100-200号池 | [https://api.routeeasy.ai](https://api.routeeasy.ai) |
 | **017** | **LinkAI** | `0.4×` | 96% | 真实 | 83% | Plus 号池 | [https://linkai.pics](https://linkai.pics) |
-| **018** | **CoreCode** | `0.7×` | 96% | 真实 | 92% | Pro 号池 | [https://corecode.live](https://corecode.live) |
+| **018** | **CoreCode** | `0.7×` | 96% | 真实 | 92% | Pro 100-200号池 | [https://corecode.live](https://corecode.live) |
 | **019** | **三头牛** | `1.36×` | 96% | 真实 | 95% | Plus 号池 | [https://36niu.com](https://36niu.com) |
-| **020** | **Ofapp API** | `0.5×` | 96% | 真实 | 85% | Pro 号池 | [https://api.ofapp.cn](https://api.ofapp.cn) |
-| **021** | **LinksAPI** | `0.55×` | 95% | 真实 | 84% | Plus/Pro 号池 | [https://linksapi.cn](https://linksapi.cn) |
-| **022** | **ClaudeHub** | `0.3×` | 95% | 真实 | 89% | Plus/Pro 号池 | [https://qinzhiai.com](https://qinzhiai.com) |
-| **023** | **SongSong AI** | `0.25×` | 95% | 真实 | 84% | Plus/Pro 号池 | [https://ai.songsongcard.shop](https://ai.songsongcard.shop) |
+| **020** | **Ofapp API** | `0.5×` | 96% | 真实 | 85% | Pro 100-200号池 | [https://api.ofapp.cn](https://api.ofapp.cn) |
+| **021** | **LinksAPI** | `0.55×` | 95% | 真实 | 84% | Plus/Pro 100-500号池 | [https://linksapi.cn](https://linksapi.cn) |
+| **022** | **ClaudeHub** | `0.3×` | 95% | 真实 | 89% | Plus/Pro 100-500号池 | [https://qinzhiai.com](https://qinzhiai.com) |
+| **023** | **SongSong AI** | `0.25×` | 95% | 真实 | 84% | Plus/Pro 100-500号池 | [https://ai.songsongcard.shop](https://ai.songsongcard.shop) |
 | **024** | **球球Token** | `0.4×` | 95% | 真实 | 87% | Plus 号池 | [https://qiuqiutoken.net](https://qiuqiutoken.net) |
 
 </details>
@@ -90,21 +90,21 @@
 
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **025** | **FastAI** | `0.3×` | 94% | 真实 | 85% | Pro 号池 | [https://www.fastaitoken.com](https://www.fastaitoken.com) |
+| **025** | **FastAI** | `0.3×` | 94% | 真实 | 85% | Pro 100-500号池 | [https://www.fastaitoken.com](https://www.fastaitoken.com) |
 | **026** | **Feng API** | `0.3×` | 94% | 真实 | 86% | Pro 号池 | [https://api.feng.cx](https://api.feng.cx) |
-| **027** | **LV Ping** | `0.3×` | 94% | 真实 | 83% | Pro 号池 | [https://api.lvping.cloud](https://api.lvping.cloud) |
+| **027** | **LV Ping** | `0.3×` | 94% | 真实 | 83% | Pro 100-500号池 | [https://api.lvping.cloud](https://api.lvping.cloud) |
 | **028** | **Pdh API** | `0.25×` | 94% | 大概率 | 84% | Plus/Pro 号池 | [https://pdhlzy.com](https://pdhlzy.com) |
-| **029** | **KuaiAPI** | `0.3×` | 94% | 大概率 | 82% | Plus/Pro 号池 | [https://kuaiapi.net](https://kuaiapi.net) |
+| **029** | **KuaiAPI** | `0.3×` | 94% | 大概率 | 82% | Plus/Pro 100-500号池 | [https://kuaiapi.net](https://kuaiapi.net) |
 | **030** | **boxying** | `0.3×` | 93% | 大概率 | 82% | Plus 号池 | [https://boxying.com](https://boxying.com) |
 | **031** | **AiXor** | `0.3×` | 91% | 大概率 | 82% | Pro 号池 | [https://aixor.org](https://aixor.org) |
 | **032** | **小护** | `0.3×` | 91% | 大概率 | 83% | Plus/Pro 号池 | [https://new.vethra.top](https://new.vethra.top) |
-| **033** | **Future API** | `0.2×` | 91% | 大概率 | 84% | Pro 号池 | [https://futureapi.top](https://futureapi.top) |
+| **033** | **Future API** | `0.2×` | 91% | 大概率 | 84% | Pro 100-500号池 | [https://futureapi.top](https://futureapi.top) |
 | **034** | **CCTQ** | `0.2×` | 91% | 大概率 | 85% | Plus/Pro 号池 | [https://cctq.ai](https://cctq.ai) |
 | **035** | **TokenFlux** | `0.2×` | 90% | 大概率 | 83% | Plus/Pro 号池 | [https://tokenflux.cloud](https://tokenflux.cloud) |
-| **036** | **TokenSupply** | `0.2×` | 90% | 大概率 | 89% | Pro 号池 | [https://www.tokensupply.net](https://www.tokensupply.net) |
-| **037** | **UU API** | `0.2×` | 90% | 大概率 | 85% | Plus/Pro 号池 | [https://uuapi.io](https://uuapi.io) |
+| **036** | **TokenSupply** | `0.2×` | 90% | 大概率 | 89% | Pro 100-500号池 | [https://www.tokensupply.net](https://www.tokensupply.net) |
+| **037** | **UU API** | `0.2×` | 90% | 大概率 | 85% | Plus/Pro 100-500号池 | [https://uuapi.io](https://uuapi.io) |
 | **038** | **词元树** | `0.2×` | 90% | 大概率 | 89% | Plus/Pro 号池 | [https://aitreez.com](https://aitreez.com) |
-| **039** | **卡皮巴拉API** | `0.3×` | 90% | 大概率 | 90% | Pro 号池 | [https://kapibala.asia](https://kapibala.asia) |
+| **039** | **卡皮巴拉API** | `0.3×` | 90% | 大概率 | 90% | Pro 100-500号池 | [https://kapibala.asia](https://kapibala.asia) |
 
 </details>
 
@@ -116,11 +116,11 @@
 
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **040** | **API VibeCoding** | `0.15×` | 58% | 大概率 | 82% | Pro 号池 | [https://apiclaude.cc](https://apiclaude.cc) |
-| **041** | **科圆API** | `0.15×` | 56% | 大概率 | 82% | Plus/Pro 号池 | [https://newapi.ailyyzdk.xyz](https://newapi.ailyyzdk.xyz) |
+| **040** | **API VibeCoding** | `0.15×` | 58% | 大概率 | 82% | Pro 100-500号池 | [https://apiclaude.cc](https://apiclaude.cc) |
+| **041** | **科圆API** | `0.15×` | 56% | 大概率 | 82% | Plus/Pro 100-500号池 | [https://newapi.ailyyzdk.xyz](https://newapi.ailyyzdk.xyz) |
 | **042** | **Meinianda AI** | `0.12×` | 56% | 大概率 | 85% | Pro 号池 | [https://meinianda.top](https://meinianda.top) |
 | **043** | **VM2** | `0.12×` | 55% | 大概率 | 91% | Plus/Pro 号池 | [https://vm2.pro](https://vm2.pro) |
-| **044** | **EthanCode** | `0.13×` | 54% | 大概率 | 91% | Plus/Pro 号池 | [https://api.ethancode.xyz](https://api.ethancode.xyz) |
+| **044** | **EthanCode** | `0.13×` | 54% | 大概率 | 91% | Plus/Pro 100-500号池 | [https://api.ethancode.xyz](https://api.ethancode.xyz) |
 | **045** | **deepkey** | `0.12×` | 53% | 大概率 | 84% | Plus/Pro 号池 | [https://deepkey.top](https://deepkey.top) |
 | **046** | **Model Gate** | `0.18×` | 52% | 大概率 | 88% | Pro 号池 | [https://modelgate.app](https://modelgate.app) |
 | **047** | **Claude API** | `0.15×` | 52% | 大概率 | 95% | Plus 号池 | [https://claude-api.org](https://claude-api.org) |
@@ -130,12 +130,12 @@
 | **051** | **H API** | `0.18×` | 46% | 大概率 | 92% | Pro 号池 | [https://hapiopen.cc](https://hapiopen.cc) |
 | **052** | **OpenOx** | `0.12×` | 46% | 大概率 | 89% | Plus/Pro 号池 | [https://openox.tech](https://openox.tech) |
 | **053** | **MaiAI** | `0.15×` | 45% | 大概率 | 95% | Plus/Pro 号池 | [https://maiai.ai](https://maiai.ai) |
-| **054** | **xmapi** | `0.15×` | 45% | 大概率 | 86% | Plus/Pro 号池 | [https://code.xmapi.cc](https://code.xmapi.cc) |
+| **054** | **xmapi** | `0.15×` | 45% | 大概率 | 86% | Plus/Pro 100-500号池 | [https://code.xmapi.cc](https://code.xmapi.cc) |
 | **055** | **YUapi** | `0.13×` | 44% | 大概率 | 90% | Plus/Pro 号池 | [https://api.yuaiapi.com](https://api.yuaiapi.com) |
-| **056** | **Sub2API** | `0.15×` | 42% | 大概率 | 80% | Plus/Pro 号池 | [https://api.247kan.com](https://api.247kan.com) |
+| **056** | **Sub2API** | `0.15×` | 42% | 大概率 | 80% | Plus/Pro 100-500号池 | [https://api.247kan.com](https://api.247kan.com) |
 | **057** | **星舟API** | `0.16×` | 41% | 大概率 | 92% | Pro 号池 | [https://ai.070798.xyz](https://ai.070798.xyz) |
 | **058** | **API BASIS** | `0.14×` | 41% | 大概率 | 91% | Plus/Pro 号池 | [https://apibasis.com](https://apibasis.com) |
-| **059** | **Xinyue AI** | `0.13×` | 41% | 大概率 | 86% | Plus/Pro 号池 | [https://xinyue.mom](https://xinyue.mom) |
+| **059** | **Xinyue AI** | `0.13×` | 41% | 大概率 | 86% | Plus/Pro 100-500号池 | [https://xinyue.mom](https://xinyue.mom) |
 | **060** | **YouPai API** | `0.15×` | 40% | 大概率 | 93% | Plus 号池 | [https://console.youpai.de](https://console.youpai.de) |
 
 <details open>
@@ -149,15 +149,15 @@
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
 | **061** | **UoCode** | `0.18×` | 39% | 大概率 | 91% | Pro 号池 | [https://www.aitoke.top](https://www.aitoke.top) |
-| **062** | **神盾 API** | `0.12×` | 39% | 大概率 | 93% | Plus/Pro 号池 | [https://shendun.vip](https://shendun.vip) |
+| **062** | **神盾 API** | `0.12×` | 39% | 大概率 | 93% | Plus/Pro 100-500号池 | [https://shendun.vip](https://shendun.vip) |
 | **063** | **2xapi** | `0.12×` | 38% | 大概率 | 94% | Plus/Pro 号池 | [https://2xapi.com](https://2xapi.com) |
 | **064** | **1024 TOKEN** | `0.12×` | 37% | 大概率 | 80% | Plus/Pro 号池 | [https://api.1024token.xyz](https://api.1024token.xyz) |
 | **065** | **Top-API** | `0.136×` | 37% | 大概率 | 87% | Plus/Pro 号池 | [https://api-top.com](https://api-top.com) |
-| **066** | **Ruoli API** | `0.16×` | 36% | 大概率 | 89% | Plus/Pro 号池 | [https://ruoli.dev](https://ruoli.dev) |
+| **066** | **Ruoli API** | `0.16×` | 36% | 大概率 | 89% | Plus/Pro 100-500号池 | [https://ruoli.dev](https://ruoli.dev) |
 | **067** | **Hi-Code** | `0.13×` | 35% | 大概率 | 88% | Pro 号池 | [https://hi-code.cc](https://hi-code.cc) |
 | **068** | **AceAI** | `0.15×` | 34% | 大概率 | 85% | Plus/Pro 号池 | [https://api-cn.aceai.space](https://api-cn.aceai.space) |
-| **069** | **LingYiCai** | `0.18×` | 33% | 大概率 | 85% | Plus/Pro 号池 | [https://new.lingyicai.xyz](https://new.lingyicai.xyz) |
-| **070** | **SpectraRouter** | `0.15×` | 33% | 大概率 | 83% | Plus/Pro 号池 | [https://api.l4dder.dpdns.org](https://api.l4dder.dpdns.org) |
+| **069** | **LingYiCai** | `0.18×` | 33% | 大概率 | 85% | Plus/Pro 100-500号池 | [https://new.lingyicai.xyz](https://new.lingyicai.xyz) |
+| **070** | **SpectraRouter** | `0.15×` | 33% | 大概率 | 83% | Plus/Pro 100-500号池 | [https://api.l4dder.dpdns.org](https://api.l4dder.dpdns.org) |
 | **071** | **天枢** | `0.18×` | 32% | 大概率 | 88% | Pro 号池 | [https://tian-shu.org](https://tian-shu.org) |
 | **072** | **苹果社区AI** | `0.11×` | 30% | 大概率 | 85% | Plus/Pro 号池 | [https://api.mcapple.top](https://api.mcapple.top) |
 | **073** | **DuckCoding** | `0.1×` | 30% | 大概率 | 89% | Plus/Pro 号池 | [https://www.duckcoding.ai](https://www.duckcoding.ai) |
@@ -174,7 +174,7 @@
 | **084** | **API-Paths** | `0.1×` | 26% | 可疑 | 91% | Plus 号池 | [https://apipaths.com](https://apipaths.com) |
 | **085** | **Longent** | `0.1×` | 26% | 可疑 | 85% | Plus 号池 | [https://longent.tech](https://longent.tech) |
 | **086** | **Orbelis** | `0.1×` | 25% | 可疑 | 86% | Pro 号池 | [https://nova.vcrauo.com](https://nova.vcrauo.com) |
-| **087** | **BearLab AI** | `0.1×` | 25% | 可疑 | 95% | Plus/Pro 号池 | [https://bearlab.space](https://bearlab.space) |
+| **087** | **BearLab AI** | `0.1×` | 25% | 可疑 | 95% | Plus/Pro 100-500号池 | [https://bearlab.space](https://bearlab.space) |
 | **088** | **OpenLux** | `0.1×` | 25% | 可疑 | 95% | Plus/Pro 号池 | [https://api.openlux.ai](https://api.openlux.ai) |
 | **089** | **BuaGa API** | `0.11×` | 23% | 可疑 | 82% | Plus/Pro 号池 | [https://buaga.dpdns.org](https://buaga.dpdns.org) |
 | **090** | **NikoAPI** | `0.1×` | 23% | 可疑 | 95% | Plus/Pro 号池 | [https://nikoapi.xyz](https://nikoapi.xyz) |
