@@ -48,7 +48,7 @@
 | **003** | **API Station** | `0.18×` | 98% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
 | **004** | **PuLuAI** | `0.35×` | 98% | 真实 | 91% | Plus/Pro 100-500号池 | [https://www.puluai.com](https://www.puluai.com) |
 | **005** | **云间API** | `0.35×` | 98% | 真实 | 89% | Plus/Pro 200-500号池 | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
-| **006** | **RunAPI** | `0.5×` | 98% | 真实 | 90% | Plus 100-500号池 | [https://runapi.host](https://runapi.host) |
+| **006** | **RunAPI** | `0.5×` | 98% | 真实 | 90% | Plus/Pro 100-500号池 | [https://runapi.host](https://runapi.host) |
 
 </details>
 
