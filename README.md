@@ -9,6 +9,8 @@
   <a href="#overview"><img alt="收录站点: 150" src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-150-377DFF?style=flat-square" /></a>
   <a href="#tiers"><img alt="分级: 6" src="https://img.shields.io/badge/%E5%88%86%E7%BA%A7-6-brightgreen?style=flat-square" /></a>
   <a href="https://github.com/lmdk321321/GPT-Rankings/issues"><img alt="欢迎贡献" src="https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E%E8%B4%A1%E7%8C%AE-Issues-9063CD?style=flat-square" /></a>
+
+<p align="center"><sub>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · OpenAI API Proxy 排行 · Claude API 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法</sub></p>
 </p>
 
 
@@ -254,6 +256,13 @@
 
 ---
 
+## 📌 数据与利益声明
+
+- **更新频率**：榜单每周复核，页面顶部标注最近一次更新日期。
+- **数据口径**：倍率为各家标示值；智商测试通过率、缓存命中率、号池类型来自公开信息与社区实测，非官方审计。
+- **利益声明**：本项目自营中转服务（排名第 003），**榜单收录免费，不接受付费改排名**。任何站点均可通过 Issue 申请收录或申诉数据。
+- **可复现**：欢迎提交你自己的实测记录，我们会标注来源与测试时间后修正。
+
 ## 🧪 评测标准
 
 
@@ -262,6 +271,22 @@
 3. **响应体验：**首字延迟、整体响应时间、吞吐及高峰期波动。
 4. **价格透明度：**实际计费单位、账单可验证性、价格变动记录。
 5. **安全与合规：**隐私政策、密钥与日志处理、服务条款、主体信息。
+
+## 🏷️ 上榜了？挂个徽章
+
+榜内站点都可以把名次挂在自己的 README / 官网上，一键复制：
+
+```markdown
+[![GPT-Rankings TOP 3](https://img.shields.io/badge/GPT--Rankings-TOP%203-377DFF?style=flat-square)](https://github.com/lmdk321321/GPT-Rankings)
+```
+
+挂徽章后请开一个 Issue 告知，我们会在下表登记。
+
+| 站点 | 徽章 | 来源 |
+|:---|:---|:---|
+| _虚位以待，欢迎榜内站点自取_ | | |
+
+---
 
 ## 🤝 参与共建
 
