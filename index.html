@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 中转站排行榜（2026 年 12 月）：150 家 GPT / Claude / 大模型 API 中转实测对比 | GPT-Rankings</title>
+<meta name="description" content="GPT-Rankings 收录 150 家面向国内用户的 AI 大模型 API 中转站，按标示倍率、模型一致性（智商测试）、缓存命中率、号池类型、分时段可用率整理，每周复核。收录免费，不收钱改排名。">
+<meta name="keywords" content="AI中转站,大模型API中转,GPT API 中转,Claude API 中转,OpenAI API 充值,中转站排行榜,API 中转对比">
+<link rel="canonical" href="https://github.com/lmdk321321/GPT-Rankings">
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}
+h1{font-size:28px}h2{margin-top:36px;font-size:21px;border-bottom:1px solid #d0d7de;padding-bottom:6px}h3{margin-top:26px;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left}th{background:#f6f8fa}
+a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
+.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}
+.small{color:#656d76;font-size:13px}
+</style>
+</head>
+<body>
+<h1>AI 中转站排行榜（2026 年 12 月）</h1>
+<p><strong>GPT-Rankings</strong> 是一个面向国内用户的公开榜单，收录 <strong>150 家</strong> GPT / Claude / 大模型 API 中转（API 中转、API relay、API 网关）服务，每周复核一次。榜单想解决的是一个问题：<em>同一家中转站在整体市场里大概处于什么位置</em>——而不是替谁打广告。</p>
+<p class="small">主仓库与完整数据：<a href="https://github.com/lmdk321321/GPT-Rankings">github.com/lmdk321321/GPT-Rankings</a>（本页是同一份数据的静态落地页）</p>
+
+<h2>怎么看这份榜单（五个维度）</h2>
+<ol>
+<li><strong>模型与输出一致性：</strong>模型身份核对、指令遵循、推理与代码任务基准，以及是否出现响应截断（也就是大家常说的“掉血”“降智”）。</li>
+<li><strong>可用性与稳定性：</strong>成功请求率、限流与错误率、多时段可用率。</li>
+<li><strong>响应体验：</strong>首字延迟、整体响应时间、吞吐，以及高峰期波动。</li>
+<li><strong>价格透明度：</strong>实际计费单位（标示倍率）、账单可验证性、价格变动记录。</li>
+<li><strong>安全与合规：</strong>隐私政策、密钥与日志处理、服务条款、主体信息。</li>
+</ol>
+<p>榜单按综合结果分成六档：<code>1–6</code>、<code>7–24</code>、<code>25–39</code>、<code>40–60</code>、<code>61–96</code>、<code>97–150</code>。整体分布很直白：头部的模型一致性通过率在 98%–99%，而尾部一批只有 1%–2%——差距是真实存在的，只是平时没人把 150 家摆在一张表上。</p>
+
+<h2>夯档（TOP 1–6）</h2>
+<table>
+<tr><th>名次</th><th>站点</th><th>标示倍率</th><th>模型一致性</th><th>缓存命中</th><th>号池</th><th>入口</th></tr>
+<tr><td>001</td><td>iAgent</td><td>0.4×</td><td>99%</td><td>真实</td><td>97%</td><td><a href="https://ai.iagent.dev/">ai.iagent.dev</a></td></tr>
+<tr><td>002</td><td>StarLink API</td><td>0.35×</td><td>99%</td><td>真实</td><td>92%</td><td><a href="https://sub.chancexj.com">sub.chancexj.com</a></td></tr>
+<tr><td>003</td><td>API Station</td><td>0.18×</td><td>99%</td><td>真实</td><td>96%</td><td><a href="https://share-codex.top/">share-codex.top</a></td></tr>
+<tr><td>004</td><td>PuLuAI</td><td>0.35×</td><td>99%</td><td>真实</td><td>91%</td><td><a href="https://www.puluai.com">www.puluai.com</a></td></tr>
+<tr><td>005</td><td>云间API</td><td>0.35×</td><td>98%</td><td>真实</td><td>89%</td><td><a href="https://cloudzone-api.cyou">cloudzone-api.cyou</a></td></tr>
+<tr><td>006</td><td>RunAPI</td><td>0.5×</td><td>98%</td><td>真实</td><td>90%</td><td><a href="https://runapi.host">runapi.host</a></td></tr>
+</table>
+<p class="small">表中“模型一致性 / 缓存命中”两列取自完整 README 的对应列，展示口径与主仓库一致；完整 150 家与每周复核记录以主仓库为准。</p>
+
+<h2>国内用户最常搜的几个问题</h2>
+<h3>国内无法支付 OpenAI API 怎么办？</h3>
+<p>常见三条路：绑外币卡、买 ChatGPT/Claude 订阅号、走 API 中转站。中转站适合“只想按量用 API、不想折腾支付和封号”的人；它的代价是多一层服务商信任，所以更要看账单能不能自己核对、倍率是不是明码标价的。</p>
+<h3>大模型 API 中转怎么挑？</h3>
+<p>先看三件事就够了：<strong>标示倍率是否可核对</strong>、<strong>模型一致性（智商测试）通过率</strong>、<strong>缓存命中率</strong>。倍率低于市场明显一档但通过率掉到个位数的，通常意味着它在用便宜通道。号池类型和规模决定高峰期会不会被挤爆。</p>
+<h3>中转站会不会“掉血”？</h3>
+<p>会，而且差距很大——这也是这份榜存在的原因。榜内模型一致性从 99% 到 1% 都有，同一个价位档内部的差异往往比价位本身的差异更大。</p>
+
+<div class="note"><strong>利益声明：</strong>这个榜单是我做的，我自己的中转站（<a href="https://share-codex.top/">share-codex.top</a>）也在榜上（第 3）。收录免费，不收钱改排名，任何站点都可以通过 Issue 申请收录或对拍数据。</div>
+
+<p class="small">收录不等于推荐，排名不等于事实认定。价格、资质、隐私、稳定性请独立核查。数据更新时间：2026-12（每周复核）。</p>
+</body>
+</html>
