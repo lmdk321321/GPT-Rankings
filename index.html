@@ -16,6 +16,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid 
 a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
 .note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}
 .small{color:#656d76;font-size:13px}
+nav a{margin-right:14px}
 </style>
 <script type="application/ld+json">
 {
@@ -32,16 +33,17 @@ a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
   "@type": "FAQPage",
   "mainEntity": [
     {"@type":"Question","name":"AI 中转站排行榜 2026 怎么看？","acceptedAnswer":{"@type":"Answer","text":"本榜收录 150 家，按五个维度整理：标示倍率、模型一致性（同一段指令在官方和中转端答案是否一致）、缓存命中率、号池类型与规模、分时段可用率，按综合结果分六档，每周复核。头部通过率 98%–99%，尾部一批只有 1%–2%。"}},
-    {"@type":"Question","name":"国内无法支付 OpenAI API 怎么办？","acceptedAnswer":{"@type":"Answer","text":"常见三条路：绑外币卡、买 ChatGPT 或 Claude 订阅号、走第三方 API 中转。中转适合只想按量用 API 的人，代价是多一层服务商信任，所以要优先看账单能否自行核对、倍率是否明码标价。"}},
+    {"@type":"Question","name":"国内无法支付 OpenAI API 怎么办？","acceptedAnswer":{"@type":"Answer","text":"常见三条路：绑外币卡、买 ChatGPT 或 Claude 订阅号、走第三方 API 中转。中转适合只想按量用 API 的人，代价是多一层服务商信任，所以要优先看账单能否自行核对、倍率是否明码标价。详细展开见同站的《国内无法支付 OpenAI API 怎么办》一页。"}},
     {"@type":"Question","name":"Claude API 中转怎么挑？","acceptedAnswer":{"@type":"Answer","text":"先看三件事：标示倍率能否核对、模型一致性通过率、缓存命中率。号池类型和规模决定高峰期表现。价格明显低于市场但一致性掉到个位数的，通常是通道不同而不是真的便宜。"}},
     {"@type":"Question","name":"大模型 API 按量计费的站怎么对比才准？","acceptedAnswer":{"@type":"Answer","text":"把同一段提示词在官方端和候选端各跑一遍，核对返回内容、token 计数与计费单位，再看多时段（尤其晚高峰）可用率。只能相信后台数字的，等于没有可验证性。"}},
-    {"@type":"Question","name":"榜单里说的智商测试是什么？","acceptedAnswer":{"@type":"Answer","text":"就是模型一致性测试：用同一批指令、推理与代码基准核对返回结果，看中转端有没有换模型、截断或降级。榜内结果从 99% 到 1% 都有，这是这份榜单存在的意义。"}},
+    {"@type":"Question","name":"榜单里说的智商测试是什么？","acceptedAnswer":{"@type":"Answer","text":"就是模型一致性测试：用同一批指令、推理与代码基准核对返回结果，看中转端有没有换模型、截断或降级。榜内结果从 99% 到 1% 都有，这是这份榜单存在的意义。详细步骤见同站的《中转站降智怎么测》一页。"}},
     {"@type":"Question","name":"榜单收钱吗？会不会花钱改排名？","acceptedAnswer":{"@type":"Answer","text":"收录免费，不收钱改排名。任何站点都可以通过 GitHub Issue 申请收录或提交可复现的测试记录对拍，核对后会标注来源并修正。"}}
   ]
 }
 </script>
 </head>
 <body>
+<nav><a href="./openai-api-pay-from-china.html">国内无法支付 OpenAI API 怎么办</a><a href="./verify-relay-no-downgrade.html">中转站降智（掉血）怎么测</a></nav>
 <h1>AI 中转站排行榜（2026 年 12 月）</h1>
 <p><strong>GPT-Rankings</strong> 是一个面向国内用户的公开榜单，收录 <strong>150 家</strong> GPT / Claude / 大模型 API 中转（API 中转、API relay、API 网关）服务，每周复核一次。榜单想解决的是一个问题：<em>同一家中转站在整体市场里大概处于什么位置</em>——而不是替谁打广告。</p>
 <p>主仓库与完整数据：<a href="https://github.com/lmdk321321/GPT-Rankings">github.com/lmdk321321/GPT-Rankings</a>（本页是同一份数据的静态落地页）</p>
@@ -74,7 +76,7 @@ a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
 <p>看维度口径是否统一：倍率、模型一致性、缓存命中、号池、多时段可用率，这五项要能对上同一把尺子。只做价格表、不做一致性验证的“排行榜”，本质是广告位合集。本榜的分布是头部 98%–99%、尾部 1%–2%，中间差异主要出在通道而不是标价。</p>
 
 <h3>国内无法支付 OpenAI API 怎么办？</h3>
-<p>常见三条路：绑外币卡、买 ChatGPT / Claude 订阅号、走按量的第三方中转。前两条的门槛是卡和封号，第三条的门槛是信任——你没法直接验证它有没有换模型。所以我的顺序是：能否小额实测 → 账单能否自己核对 → 最后才比价格。</p>
+<p>常见三条路：绑外币卡、买 ChatGPT / Claude 订阅号、走按量的第三方中转。前两条的门槛分别是卡和封号，第三条的门槛是信任——你没法直接验证它有没有换模型。所以我的顺序是：能否小额实测 → 账单能否自己核对 → 最后才比价格。这一条我单独写了一页：<a href="./openai-api-pay-from-china.html">国内无法支付 OpenAI API 怎么办：三条路的实际门槛</a>。</p>
 
 <h3>Claude API 中转怎么挑？</h3>
 <p>Claude 这条线还要多看一眼号池类型与规模：订阅号凑出来的池子和直连池子在晚高峰的表现完全是两回事。榜内同一价位档内部的差异，往往比价位之间的差异更大。</p>
@@ -83,7 +85,7 @@ a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
 <p>同一段提示词在官方端和候选端各跑一遍，核对返回内容与 token 计费，能自己算平的才算可核对。只能信后台数字的，本质上就是信仰充值。这条比任何宣传都有用。</p>
 
 <h3>榜里说的“智商测试”是什么？</h3>
-<p>就是模型一致性测试：同一批指令、推理与代码基准，核对中转端有没有换模型、截断或降级。榜内从 99% 到 1% 都有——这正是把 150 家摆到一张表上的意义。</p>
+<p>就是模型一致性测试：同一批指令、推理与代码基准，核对中转端有没有换模型、截断或降级。榜内从 99% 到 1% 都有——这正是把 150 家摆到一张表上的意义。具体怎么跑，见：<a href="./verify-relay-no-downgrade.html">中转站降智（掉血）怎么测：可复现的四步</a>。</p>
 
 <div class="note"><strong>利益声明：</strong>这个榜单是我做的，我自己的中转站（<a href="https://share-codex.top/">share-codex.top</a>）也在榜上（第 3）。收录免费，不收钱改排名，任何站点都可以通过 Issue 申请收录或对拍数据。</div>
 

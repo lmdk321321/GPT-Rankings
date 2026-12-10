@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国内无法支付 OpenAI API 怎么办：三条路的实际门槛与风险（2026）| GPT-Rankings</title>
+<meta name="description" content="国内要给 OpenAI API 付款，实际只有三条路：外币卡直充、买订阅号、走第三方按量中转。本页把三条路各自的门槛、风险和适用人群写清楚，附自查清单。">
+<link rel="canonical" href="https://lmdk321321.github.io/GPT-Rankings/openai-api-pay-from-china.html">
+<meta name="robots" content="max-image-preview:large">
+<style>body{body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}h1{font-size:26px}h2{margin-top:32px;font-size:20px;border-bottom:1px solid #d0d7de;padding-bottom:6px}a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}.small{color:#656d76;font-size:13px}nav a{margin-right:14px}}</style>
+</head>
+<body>
+<nav><a href="./">← 返回榜单首页</a><a href="./verify-relay-no-downgrade.html">中转站降智怎么验证 →</a></nav>
+<h1>国内无法支付 OpenAI API 怎么办：三条路的实际门槛</h1>
+<p>先说结论：这不是「哪个便宜」的问题，是「哪条路的门槛你跨得过」的问题。三条路的门槛完全不同，选错方向比选错供应商更浪费钱。</p>
+
+<h2>路 1：外币卡 / 虚拟卡直充官方</h2>
+<p>门槛是一张能过 PayFromChina / 国际收单的卡，以及额度。优点是链路最短：账单、用量、条款都在官方后台，出问题能查。代价是卡本身的获取成本，以及支付风控——这一层不是服务商能替承担的。</p>
+<p>适合：本来就有外币卡、用量稳定、要开正式发票的人。</p>
+
+<h2>路 2：买订阅号（Plus / Pro / Max 这类）</h2>
+<p>门槛最低，价格看着也最漂亮，但你买到的常常是「共享号池里的一个位置」。封号风险在卖家那一侧，不出事没人在意，出事的时候你只剩下聊天记录。有些号池还会限功能（比如不让用长上下文、不让接 API）。</p>
+<p>适合：日常聊天、轻度使用、不需要开发票、也不需要 API 接口的人。</p>
+
+<h2>路 3：第三方按量中转（OpenAI 兼容接口）</h2>
+<p>适合「只想按量用 API、把模型接进自己代码里」的人。它的代价不是价格，是信任：你看到的是它的后台数字，看不到它的上游到底是什么。</p>
+<p>所以这条路上，能自己核对账单比标价重要得多。我的做法是：充最小档，拿同一批指令跑一遍，把 prompt / completion / cached tokens 三项抄下来，按它公布的价目算一遍，和它实际扣的余额对得上才算数。对不平的，价格再低也不要长期放余额。</p>
+
+<h2>自查清单（不管选哪条都建议跑一遍）</h2>
+<ol>
+<li>收款主体是谁：公司、个体户还是个人？账单调不调得出来？</li>
+<li>密钥和日志怎么处理：你的 prompt 会不会留档、会不会被拿去做训练，条款里有没有写。</li>
+<li>上游是什么：官方 API 转售、企业协议号，还是订阅号凑出来的池子。</li>
+<li>能不能小额验证：能不能自助核对账单，还是只能信后台数字。</li>
+<li>有没有历史价格记录：调价通知不通知，这一条能看出运营习惯。</li>
+</ol>
+
+<div class="note"><strong>利益声明：</strong>这个榜单是我做的，我自己的中转站（<a href="https://share-codex.top/">share-codex.top</a>）也在榜上（第 3）。收录免费，不收钱改排名，任何站点都可以通过 Issue 申请收录或对拍数据。本页只讲方法，不替你下法律结论。</div>
+
+<p class="small">主仓库与完整数据：<a href="https://github.com/lmdk321321/GPT-Rankings">github.com/lmdk321321/GPT-Rankings</a> · 数据每周复核 · 2026-12</p>
+</body>
+</html>

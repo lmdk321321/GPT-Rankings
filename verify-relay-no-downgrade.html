@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中转站会不会降智（掉血）：我自己固定跑的可复现验证步骤 | GPT-Rankings</title>
+<meta name="description" content="判断一家 API 中转站有没有换模型、有没有降级，不用靠声明。本页是实际在跑的四步验证方法：身份核对、指令遵循、推理与代码基准、截断检查，附成本与判定口径。">
+<link rel="canonical" href="https://lmdk321321.github.io/GPT-Rankings/verify-relay-no-downgrade.html">
+<meta name="robots" content="max-image-preview:large">
+<style>body{body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}h1{font-size:26px}h2{margin-top:32px;font-size:20px;border-bottom:1px solid #d0d7de;padding-bottom:6px}a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}.small{color:#656d76;font-size:13px}nav a{margin-right:14px}}</style>
+</head>
+<body>
+<nav><a href="./">← 返回榜单首页</a><a href="./openai-api-pay-from-china.html">国内怎么给 OpenAI API 付款 →</a></nav>
+<h1>中转站降智（掉血）怎么测：可复现的四步</h1>
+<p>很多人挑中转站只看倍率，但真正的差异在「同一笔钱买到的模型是不是同一个」。这件事不用猜，可以自己跑。</p>
+
+<h2>四个步骤</h2>
+<h3>1. 身份核对</h3>
+<p>同一段提示词分别发官方端和候选端。问「你是什么模型」只能算热身，关键是夹几个只有特定模型系列才会稳定答对的陷阱题——答对不代表没问题，答错基本可以直接判。</p>
+<h3>2. 指令遵循</h3>
+<p>固定一批带格式约束的任务：要求输出 JSON、限制字数、限制条数。降级的常见表现不是答错，是开始丢约束——字数超了、字段少了、该分点的写成一段。</p>
+<h3>3. 推理与代码基准</h3>
+<p>同一批题两边对照跑，重点不是分数，是看有没有「系统性变笨」：如果错的题集中在多步推理和长上下文，那就是通道降级，不是随机波动。</p>
+<h3>4. 截断检查</h3>
+<p>看长回答有没有被腰斩，以及 <code>finish_reason</code> 里 <code>length</code> 出现的比例是否异常。有些站便宜是因为它偷偷把最大输出压小了。</p>
+
+<h2>判定口径</h2>
+<p>跑一轮花不了多少钱（按最便宜的档算也就几毛到一块），所以我认为任何人换站之前都该自己跑一遍，而不是看宣传。榜内目前的分布是头部通过率 98%–99%，尾部一批只有 1%–2%——同一价位档内部的差异，往往比价位之间的差异还大。</p>
+
+<div class="note"><strong>利益声明：</strong>这个榜单是我做的，我自己的中转站（<a href="https://share-codex.top/">share-codex.top</a>）也在榜上（第 3）。收录免费，不收钱改排名，任何站点都可以通过 Issue 申请收录或对拍数据。</div>
+
+<p class="small">主仓库与完整数据：<a href="https://github.com/lmdk321321/GPT-Rankings">github.com/lmdk321321/GPT-Rankings</a> · 数据每周复核 · 2026-12</p>
+</body>
+</html>
