@@ -11,6 +11,7 @@
   <a href="https://github.com/lmdk321321/GPT-Rankings/issues"><img alt="欢迎贡献" src="https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E%E8%B4%A1%E7%8C%AE-Issues-9063CD?style=flat-square" /></a>
 
 <p align="center"><sub>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · OpenAI API Proxy 排行 · Claude API 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法</sub></p>
+<p align="center"><a href="https://lmdk321321.github.io/GPT-Rankings/">在线版（同一份数据的静态页）</a> · <a href="https://share-codex.top/">自营站点说明见本站</a></p>
 </p>
 
 
