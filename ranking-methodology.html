@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="WMiLk3H3nvwa9WaGPARO10fd5QSHaDiUUx0_qb3zpb0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 中转排行榜是怎么排的：五个维度、六档分组、每周复核（方法公开）| GPT-Rankings</title>
+<meta name="description" content="GPT-Rankings 排榜方法公开：标示倍率、模型一致性、缓存命中率、号池类型与规模、多时段可用率五个维度全部实测，分六档、每周复核、历史价格保留；收录免费，不收钱改排名。">
+<meta name="keywords" content="AI中转排行,大模型API排行榜,GPT中转榜单,API中转对比,中转站评测方法">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://lmdk321321.github.io/GPT-Rankings/ranking-methodology.html">
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}
+h1{font-size:28px}h2{margin-top:36px;font-size:21px;border-bottom:1px solid #d0d7de;padding-bottom:6px}h3{margin-top:26px;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left}th{background:#f6f8fa}
+a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
+.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}
+.small{color:#656d76;font-size:13px}
+nav a{margin-right:14px}
+</style>
+</head>
+<body>
+<h1>排行榜是怎么排的：五个维度、六档分组、每周复核</h1>
+<p><sub>更新日期：2026-12-11 ｜ 榜单入口：<a href="./index.html">在线版排行榜</a> ｜ 仓库：<a href="https://github.com/lmdk321321/GPT-Rankings">GPT-Rankings</a></sub></p>
+<p>先把话说在前面：榜是我做的，我自己的站也在榜上（第 3）。<strong>收录免费，不收钱改排名</strong>——所以方法必须公开，不然这份榜跟广告位没区别。这一页写清楚我实际跑什么、不算什么、以及一家站怎么掉档。</p>
+<h2>一、五个维度（全部实测，不接受自报）</h2>
+<table><tr><th>维度</th><th>实际怎么做</th><th>为什么要算这一项</th></tr>
+<tr><td>标示倍率</td><td>按各家自己公布的价目对官方价目换算，并留存每次改价记录</td><td>看的是它敢不敢写、改价频不频繁，不是越低越好</td></tr>
+<tr><td>模型一致性</td><td>同一批题目、同一温度与官方端对拍，另加几道只有原版模型答得出的陷阱题</td><td>这一项是「有没有被换模型」的直接证据，掉血的基本都在这儿露馅（<a href="./verify-relay-no-downgrade.html">完整四步</a>）</td></tr>
+<tr><td>缓存命中率</td><td>固定长前缀反复发，看 cached tokens 有没有被单独计价</td><td>真实成本的大头，影响比倍率大一个量级</td></tr>
+<tr><td>号池类型与规模</td><td>官方转售 / 企业协议 / 订阅号凑池，能查就写，查不到标「未公开」</td><td>决定断供风险：凑池封一批号就整段掉线</td></tr>
+<tr><td>多时段可用率</td><td>早、中、晚各跑一轮，记错误率与 finish_reason 里 length 的比例</td><td>白天好看晚上掉的站不少，单时段样本不算数</td></tr></table>
+<h2>二、为什么用「档」而不是名次</h2>
+<p>一百多家排成一二三，差距全在测量误差里——同一时间段差两三个百分点太正常。所以榜内只分档：<strong>1–6 / 7–24 / 25–39 / 40–60 / 61–96 / 97–150</strong>。同档内部怎么排我不强调，档位掉下来才说明是真出问题。目前跑完的分布：头部档通过率 98%–99%，尾部一批只剩 1%–2%，中间大量是「价目写得漂亮但一致性掉得没法看」。</p>
+<h2>三、每周复核到底复核什么</h2>
+<ol><li>价目有没有改，改了就把上次的价格留着，历史价格不删；</li><li>可用性抽测，掉档的站优先复测，复测不过就挪档；</li><li>有人反馈异常（换模型、扣量、余额对不上）的站，直接进本周队列；</li><li>新增站先过一遍五项，过不了进尾档，不混进头部。</li></ol>
+<h2>四、我不测什么（免得这份榜被过度解读）</h2>
+<p>不做长时间压测，所以它不能替你回答「能不能扛住峰值」；样本量有限，所以单时段的结果只能当线索；对未公开上游来源的站，只能标「未公开」，不猜。想自己补测，方法我写在<a href="./how-to-choose-ai-api-relay.html">怎么选</a>那一页，六条自查全部能自己做。</p>
+<h2>五、怎么被收进来 / 怎么掉出去</h2>
+<p>收录走 <a href="https://github.com/lmdk321321/GPT-Rankings/issues">仓库 Issue</a>，免费，按统一口径跑；不收费，也不接受用别的资源换位置。掉档只有三种原因：一致性不过、账单算不平、可用率掉得明显。被挪档会在 Issue 里留记录，站内有被收进来后可以挂的徽章，欢迎互挂。</p>
+<p class="note"><strong>利益声明：</strong>这份榜由我维护，我自己的中转站 <a href="https://share-codex.top/">share-codex.top</a> 也在榜上（第 3），收录免费、不收钱改排名。相关页：<a href="./openai-api-pay-from-china.html">国内怎么付款</a> ｜ <a href="./verify-relay-no-downgrade.html">怎么测降智</a> ｜ <a href="./how-to-choose-ai-api-relay.html">怎么选</a>。</p>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "GPT-Rankings 榜单收钱吗？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "不收。收录免费，不收钱改排名，维护者自己的站也在榜上并已公开声明。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "榜单多久复核一次？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "每周复核：核对价目变化、抽测可用性、优先复测被反馈异常的站，历史价格保留。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "为什么分成六档而不是具体名次？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "一百多家的差距大多落在测量误差内，同档内名次意义不大，档位下降才说明真出问题。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "这份榜不测什么？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "不做长时间压测，样本量有限，对未公开上游来源的服务商只标注不猜测。"
+   }
+  }
+ ]
+}</script>
+</body>
+</html>
