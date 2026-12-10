@@ -314,3 +314,18 @@
 
 <p align="center"><strong>GPT-Rankings</strong> · 让中转站信息更易查找</p>
 <p align="center"><a href="#gpt-rankings">⬆ 返回顶部</a></p>
+
+## 🔗 同类榜单与互链
+
+已经收录我们的（对方主动收的，没花钱）：
+
+- [mn-api/awesome-ai-proxy](https://github.com/mn-api/awesome-ai-proxy)（1.0k★）：2026-12-08 提交，已进其 README。
+
+同类榜（口径不一样，欢迎互相参考，我们不互刷）：
+
+- [peter123023/awesome-claude-api](https://github.com/peter123023/awesome-claude-api)（543★）
+- [howardpen9/awesome-ai-api-proxy](https://github.com/howardpen9/awesome-ai-api-proxy)（134★）
+- [waw666waw666/awesome-ai-relay-and-cards](https://github.com/waw666waw666/awesome-ai-relay-and-cards)（114★）
+- [click33/awesome-ai-token-proxies](https://github.com/click33/awesome-ai-token-proxies)（62★）
+
+要互挂徽章/链接的，直接在本仓库开 Issue 说明——这一节只登记**确实收录了我们**的项目，不做人情交换。
