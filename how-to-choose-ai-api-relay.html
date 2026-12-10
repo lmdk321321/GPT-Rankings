@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="WMiLk3H3nvwa9WaGPARO10fd5QSHaDiUUx0_qb3zpb0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 大模型 API 中转怎么选（2026）：先分三类，再看五项口径 | GPT-Rankings</title>
+<meta name="description" content="AI 中转 / 大模型 API 中转怎么选：三类供应源、五项实测口径（倍率、模型一致性、缓存命中、号池、分时段可用率）、价格带对应的代价，以及六条能自己做的自查。收录 150 家，每周复核。">
+<meta name="keywords" content="AI中转,大模型API中转,API中转怎么选,GPT 中转,Claude API 中转,中转站推荐,API 中转对比">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://lmdk321321.github.io/GPT-Rankings/how-to-choose-ai-api-relay.html">
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}
+h1{font-size:28px}h2{margin-top:36px;font-size:21px;border-bottom:1px solid #d0d7de;padding-bottom:6px}h3{margin-top:26px;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left}th{background:#f6f8fa}
+a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
+.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}
+.small{color:#656d76;font-size:13px}
+nav a{margin-right:14px}
+</style>
+</head>
+<body>
+<h1>AI 大模型 API 中转怎么选（2026）：先分三类，再看五项口径</h1>
+<p><sub>更新日期：2026-12-10 ｜ 数据来源：<a href="./index.html">GPT-Rankings 排行榜</a>（收录 150 家，每周复核）</sub></p>
+<p>这一页只讲方法：怎么判断一家中转值不值得把 key 和钱放进去。结论先放这儿——<strong>便宜是这类服务的卖点，但“便宜从哪来”必须说得出来</strong>；说不出来的，折扣越低越危险。</p>
+<h2>一、先分清三类供应源，它们不是一回事</h2>
+<table><tr><th>类型</th><th>价格</th><th>得到什么</th><th>付出什么</th></tr>
+<tr><td>官方 API 直连</td><td>牌价</td><td>条款清楚、能开票、账单可申诉</td><td>国内门槛是卡和封号（<a href="./openai-api-pay-from-china.html">另有一页</a>）</td></tr>
+<tr><td>正规聚合（合规向）</td><td>牌价或小加价</td><td>一个 key 多家模型、账单能对上</td><td>不会比国内中转便宜</td></tr>
+<tr><td>国内第三方中转</td><td>官方的 1–4 折</td><td>便宜、免折腾、支付宝能充</td><td>信任：key 和 prompt 都从它这儿过，用量是它后台给的数字</td></tr></table>
+<p>混着比一定选错。需要发票、审计、数据不能过第三方的，直接看前两类；在意成本才进第三类，而第三类就要用下面的口径筛。</p>
+<h2>二、五项统一口径（我自己每周跑一遍的）</h2>
+<table><tr><th>口径</th><th>怎么测</th><th>为什么重要</th></tr>
+<tr><td>标示倍率</td><td>按它公布的价目对官方价目手算</td><td>只是名义成本，看的是它敢不敢写</td></tr>
+<tr><td>模型一致性（智商测试）</td><td>同批题目、同温度与官方对拍，加几道陷阱题</td><td>便宜但降智等于没省钱（<a href="./verify-relay-no-downgrade.html">四步方法</a>）</td></tr>
+<tr><td>缓存命中率</td><td>固定前缀反复发，看 cached tokens 计不计价</td><td>真实成本的大头，比倍率影响大一个量级</td></tr>
+<tr><td>号池类型与规模</td><td>官方转售 / 企业协议 / 订阅号凑池</td><td>决定断供风险：凑池封一批号就整段掉线</td></tr>
+<tr><td>多时段可用率</td><td>早中晚各跑一轮，看错误率与截断率</td><td>白天好看晚上掉的站很多</td></tr></table>
+<p>150 家跑下来，头部通过率 98%–99%，尾部一批只有 1%–2%，中间大量是“价格写得住但一致性掉得没法看”。也就是说：<strong>绝大多数便宜是假的</strong>。</p>
+<h2>三、价格带与对应的代价</h2>
+<table><tr><th>价格带（对官方）</th><th>通常来源</th><th>能长期用吗</th></tr>
+<tr><td>0.9–1.2×</td><td>官方原价转售、正规聚合</td><td>能，账单能算平，出问题有人负责</td></tr>
+<tr><td>0.5–0.8×</td><td>Batch、缓存、企业协议等真折扣</td><td>能，但要确认折扣来源说得清</td></tr>
+<tr><td>0.1–0.4×</td><td>订阅号凑池、亏本引流</td><td>看运气：封号、掉池、涨价、换地址都是常态</td></tr></table>
+<h2>四、六条自查，全都能自己做</h2>
+<ol><li>收款主体写不写清楚，账单开不开得出来；</li><li>密钥与日志怎么处理，条款里有没有写（写了不等于做了，敢写是底线）；</li><li>上游来源写不写；</li><li>小额充一笔，固定二十条任务跑一遍，把 prompt / cached / completion tokens 抄下来按价目算平，和实际扣的余额对上才算数；</li><li>账上最多放一到两周的量，省下的折扣抵不过一次跑路的本金；</li><li>至少两家在线、一主一备，key 走环境变量，切过去不用改代码。</li></ol>
+<h2>五、什么时候不该用中转</h2>
+<p>需要正式发票或合规审计；prompt 里含不能过第三方的数据；或者你的量已经大到官方的 Batch 加缓存折扣比中转还便宜——这三种情况直接用官方，别为了省一点把风险全背上。</p>
+<h2>常见问题</h2>
+<h3>中转会偷换模型吗？</h3><p>会，而且这是最常见的降智来源。别看宣传，用同一批题目加陷阱题跟官方对拍，掉血的最容易在陷阱题上露馅。</p>
+<h3>为什么有的能打到官方价的两折？</h3><p>一般是订阅号凑的池子，成本近乎固定，所以敢低价；代价是这条链路不稳定，封号封一批就断供。折扣能讲清来源的才能长用。</p>
+<h3>账单对不平怎么办？</h3><p>先用固定任务自己算平：抄 prompt / cached / completion tokens 按价目手算，对余额。误差在几个百分点内算过，解释不了差在哪的趁早撤。</p>
+<h3>中小团队怎么配比较稳？</h3><p>一主一备，主用能算平账的，备用同价位档里一致性最好的；余额都压在两周量以内，每周对一次账。</p>
+<h3>你这个榜是怎么排的，收钱吗？</h3><p>按上面的口径实测排，六档分组，每周复核，历史价格都留着。利益声明：榜是我做的，我自己的站也在榜上（第 3），收录免费，不收钱改排名。</p>
+<p><sub>榜单：<a href="./index.html">在线版排行榜</a> ｜ <a href="https://github.com/lmdk321321/GPT-Rankings">GitHub 仓库</a> ｜ <a href="https://lmdk321321.github.io/GPT-Rankings/verify-relay-no-downgrade.html">怎么测降智</a> ｜ <a href="https://lmdk321321.github.io/GPT-Rankings/openai-api-pay-from-china.html">国内怎么付款</a></sub></p>
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "中转会偷换模型吗？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "会。用同一批题目加陷阱题跟官方对拍，看模型一致性，掉血的在陷阱题上最容易露馅。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "为什么有的中转能打到官方价的两折？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "一般是订阅号凑的池子，成本近乎固定所以敢低价，代价是不稳定，封号封一批就断供。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "第三方中转的账单对不平怎么办？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "用固定任务跑一遍，把 prompt、cached、completion tokens 抄下来按它公布的价目手算，和实际扣的余额对，误差几个百分点内算过，解释不了就撤。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "中小团队怎么选中转比较稳？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "一主一备，主用账单能算平的，备用同价位档里一致性最好的，余额控制在两周量以内，每周对账。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "GPT-Rankings 榜单收钱吗？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "收录免费，不收钱改排名，每周复核。"
+   }
+  }
+ ]
+}</script>
+</body>
+</html>
