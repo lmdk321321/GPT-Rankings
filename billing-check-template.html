@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="WMiLk3H3nvwa9WaGPARO10fd5QSHaDiUUx0_qb3zpb0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中转站对账模板：二十条任务该记哪些字段（误差多大算正常）| GPT-Rankings</title>
+<meta name="description" content="自己就能跑的中转站对账模板：每条任务记 input/cache read/cache write/output、finish_reason、耗时与重试，三轮后按公布价目手算与实扣对比，误差几个百分点内算通过，并列出几种典型对不平说明什么。">
+<meta name="keywords" content="中转站 对账,API 计费 核对,缓存 计价,token 用量,finish_reason 截断">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://lmdk321321.github.io/GPT-Rankings/billing-check-template.html">
+<style>
+body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.75;color:#1f2328}
+h1{font-size:28px}h2{margin-top:36px;font-size:21px;border-bottom:1px solid #d0d7de;padding-bottom:6px}h3{margin-top:26px;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left}th{background:#f6f8fa}
+a{color:#0969da}code{background:#f6f8fa;padding:1px 5px;border-radius:4px}
+.note{background:#fff8c5;border-left:4px solid #d4a72c;padding:12px 16px;margin:24px 0}
+.small{color:#656d76;font-size:13px}
+nav a{margin-right:14px}
+</style>
+</head>
+<body>
+<h1>中转站对账模板：二十条任务该记哪些字段（可直接照抄）</h1>
+<p><sub>更新日期：2026-12-11 ｜ 榜单入口：<a href="./index.html">在线版排行榜</a> ｜ 相关：<a href="./how-to-choose-ai-api-relay.html">怎么选</a> · <a href="./verify-relay-no-downgrade.html">怎么测降智</a></sub></p>
+<p>这一页是给我自己每周跑对账用的模板，公开出来给同样被账单绕晕的人。<strong>逻辑很简单：你看到的用量数字是渠道后台记的，它既是卖家又是记账的，所以只能自己复现一遍。</strong>照抄下面这张表，二十条任务跑三轮，能算平才算数。</p>
+<h2>一、每条任务要记的字段</h2>
+<table><tr><th>字段</th><th>从哪拿</th><th>为什么要记</th></tr>
+<tr><td>任务编号 / 内容摘要</td><td>自己定，三轮不变</td><td>保证是同一批题，否则不可比</td></tr>
+<tr><td>实际使用的模型名</td><td>返回体里的 model 字段</td><td>写的和跑的不一致，就是最常见的降智来源</td></tr>
+<tr><td>prompt tokens</td><td>usage 里 input 部分</td><td>算基础费用</td></tr>
+<tr><td>cached tokens（读）</td><td>usage 里的 cache_read</td><td>命中缓存的价格通常低一档，看它有没有按这个算</td></tr>
+<tr><td>cache write tokens</td><td>usage 里的 cache_creation</td><td>写缓存一般更贵，很多争议出在这儿</td></tr>
+<tr><td>completion tokens</td><td>usage 里 output 部分</td><td>算输出费用</td></tr>
+<tr><td>finish_reason</td><td>返回体</td><td>length 比例高说明上下文被裁，你会误判成「模型变笨」</td></tr>
+<tr><td>耗时 / 是否重试</td><td>自己记</td><td>分时段可用率靠这个</td></tr>
+<tr><td>手算应扣金额</td><td>按它公布的价目算</td><td>和后台实际扣的余额对比</td></tr></table>
+<h2>二、怎么算、误差多大算正常</h2>
+<p>三轮跑完，把手算金额加总，和这段时间余额的实际减少量对比：<strong>误差在几个百分点以内算通过</strong>；对不平就问它差在哪，能解释（比如计费汇率、四舍五入、最低价档）就继续用，解释不了就撤——别信「大概是汇率」这种含糊说法，汇率是写在页面上的，不该算不平。</p>
+<h2>三、几种典型的「对不平」说明什么</h2>
+<table><tr><th>现象</th><th>大概率是什么</th></tr>
+<tr><td>后台用量永远比你自己算的多一点</td><td>计费口径不同（比如缓存读按普通输入价），或者干脆是虚标</td></tr>
+<tr><td>同一批题返回明显变笨、陷阱题答错</td><td>被换模型/降级通道，去看<a href="./verify-relay-no-downgrade.html">那四步</a></td></tr>
+<tr><td>finish_reason=length 的比例上升</td><td>上下文被截，钱照扣，活没干完</td></tr>
+<tr><td>只有夜间对不平</td><td>它白天用官方渠道、晚上用便宜池子——这属于渠道混用</td></tr></table>
+<h2>四、模板表（照抄，二十条 × 三轮）</h2>
+<table><tr><th>#</th><th>模型名</th><th>input</th><th>cache read</th><th>cache write</th><th>output</th><th>finish_reason</th><th>耗时/重试</th><th>手算</th><th>实扣</th></tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>…</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>20</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<h2>五、最后一条纪律</h2>
+<p>任何第三方，账上最多放你一到两周的量。省下来的折扣，抵不过一次跑路的本金。要开票、要条款、要数据不过第三方的，直接走官方或正规聚合，别在中转这一档硬找。</p>
+<p class="note"><strong>利益声明：</strong>榜单 <a href="https://github.com/lmdk321321/GPT-Rankings">GPT-Rankings</a> 由我维护，我自己的中转站 <a href="https://share-codex.top/">share-codex.top</a> 也在榜上（第 3），收录免费、不收钱改排名。想让榜单收你，看<a href="./get-listed-checklist.html">标准信息卡</a>那一页。</p>
+</body>
+</html>
