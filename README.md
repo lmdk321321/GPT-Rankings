@@ -3,14 +3,14 @@
 </p>
 
 <h1 align="center">GPT-Rankings</h1>
-<p align="center"><strong>国内 GPT API 中转站排行榜 · 更新日期:2026.12.11</strong></p>
+<p align="center"><strong>国内 GPT API 中转站排行榜 · 更新日期:2026.12.14</strong></p>
 
 <p align="center">
   <a href="#overview"><img alt="收录站点: 150" src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-150-377DFF?style=flat-square" /></a>
   <a href="#tiers"><img alt="分级: 6" src="https://img.shields.io/badge/%E5%88%86%E7%BA%A7-6-brightgreen?style=flat-square" /></a>
   <a href="https://github.com/lmdk321321/GPT-Rankings/issues"><img alt="欢迎贡献" src="https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E%E8%B4%A1%E7%8C%AE-Issues-9063CD?style=flat-square" /></a>
 
-<p align="center"><sub>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法</sub></p>
+<p align="center"><sub>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法</sub></p>
 <p align="center"><a href="https://lmdk321321.github.io/GPT-Rankings/">在线版（同一份数据的静态页）</a> · <a href="https://share-codex.top/">自营站点说明见本站</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/verify-relay-no-downgrade.html">怎么测降智</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/openai-api-pay-from-china.html">国内怎么付款</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/how-to-choose-ai-api-relay.html">怎么选中转（口径）</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/ranking-methodology.html">排榜方法</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/get-listed-checklist.html">被写进对比表</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/billing-check-template.html">对账模板</a></p>
 </p>
 
