@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">GPT-Rankings</h1>
-<p align="center"><strong>国内 GPT API 中转站排行榜 · 更新日期:2026.12.8</strong></p>
+<p align="center"><strong>国内 GPT API 中转站排行榜 · 更新日期:2026.12.19</strong></p>
 
 <p align="center">
   <a href="#overview"><img alt="收录站点: 150" src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-150-377DFF?style=flat-square" /></a>
@@ -45,8 +45,8 @@
 
 | 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
 |:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **001** | **Pro-AI** | `0.4×` | 99% | 真实 | 97% | Plus/Pro 200-500号池 | [https://pro-ai.cc/](https://pro-ai.cc/) |
-| **002** | **API Station** | `0.18×` | 99% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
+| **001** | **Pro-AI** | `0.24×` | 99% | 真实 | 97% | Plus/Pro 200-500号池 | [https://pro-ai.cc/](https://pro-ai.cc/) |
+| **002** | **API Station** | `0.198×` | 99% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
 | **003** | **StarLink API** | `0.35×` | 99% | 真实 | 94% | Pro 100-500 号池 | [https://sub.chancexj.com](https://sub.chancexj.com) |
 
 | **004** | **PuLuAI** | `0.35×` | 99% | 真实 | 93% | Plus/Pro 100-500号池 | [https://www.puluai.com](https://www.puluai.com) |
