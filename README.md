@@ -1,332 +1,563 @@
+<a id="ai-api-gateway-rankings"></a>
+<h1 align="center">全球AI中转站排行榜</h1>
+<p align="center"><strong>对比全球中转站的价格与综合性价比</strong></p>
+<p align="center"><strong>价格单位：美元／百万Token</strong></p>
+
 <p align="center">
-  <img src="Gpt.png" width="500" alt="Gpt-Rankings" />
+  <a href="#tiers"><img alt="中转站：84" src="https://img.shields.io/badge/%E4%B8%AD%E8%BD%AC%E7%AB%99-84-377DFF?style=flat-square" /></a>
+  <a href="#tiers"><img alt="档位：6" src="https://img.shields.io/badge/%E6%A1%A3%E4%BD%8D-6-brightgreen?style=flat-square" /></a>
+  <a href="https://github.com/lmdk321321/AI-API-Gateway-Rankings/issues/new"><img alt="欢迎投稿" src="https://img.shields.io/badge/%E6%8A%95%E7%A8%BF-%E6%AC%A2%E8%BF%8E-9063CD?style=flat-square" /></a>
 </p>
-
-<h1 align="center">GPT-Rankings</h1>
-<h1 align="center">国内AI中转站排行榜</h1>
-<p align="center"><strong>更新日期:2026.12.18</strong></p>
-
-<p align="center">
-  <a href="#overview"><img alt="收录站点: 150" src="https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%AB%99%E7%82%B9-150-377DFF?style=flat-square" /></a>
-  <a href="#tiers"><img alt="分级: 6" src="https://img.shields.io/badge/%E5%88%86%E7%BA%A7-6-brightgreen?style=flat-square" /></a>
-  <a href="https://github.com/lmdk321321/GPT-Rankings/issues"><img alt="欢迎贡献" src="https://img.shields.io/badge/%E6%AC%A2%E8%BF%8E%E8%B4%A1%E7%8C%AE-Issues-9063CD?style=flat-square" /></a>
-
 <p align="center"><sub>关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · AI API中转平台推荐 · AI中转站哪家好 · AI中转站怎么选 · AI中转站性价比排行 · AI中转站价格对比 · AI中转站倍率对比 · AI中转站折扣对比 · AI中转站实测 · AI中转站口碑对比 · AI中转站模型真实性对比 · AI中转站缓存命中率对比 · 低价AI API推荐 · 多模型API聚合平台 · 大模型API价格对比 · OpenAI兼容API中转 · OpenAI API国内接入 · ChatGPT API中转站推荐 · GPT API中转站排行榜 · GPT API价格对比 · GPT API每百万Token价格 · GPT 6.2 Sol API价格 · GPT 6.3 Astra API价格 · GPT和Claude API价格对比 · Claude中转站排行榜 · Claude API国内接入 · Claude API价格对比 · Claude API折扣 · Claude Opus 5.5 API价格 · Claude Code API中转站推荐 · Claude Code API价格对比 · Codex API中转站推荐 · Codex API价格对比 · AI编程API推荐 · API输入输出Token价格 · 中转站与官方API价格对比</sub></p>
-<p align="center"><a href="https://lmdk321321.github.io/GPT-Rankings/">在线版（同一份数据的静态页）</a> · <a href="https://share-codex.top/">自营站点说明见本站</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/verify-relay-no-downgrade.html">怎么测降智</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/openai-api-pay-from-china.html">国内怎么付款</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/how-to-choose-ai-api-relay.html">怎么选中转（口径）</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/ranking-methodology.html">排榜方法</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/get-listed-checklist.html">被写进对比表</a> · <a href="https://lmdk321321.github.io/GPT-Rankings/billing-check-template.html">对账模板</a></p>
-</p>
-
+<p align="center"><a href="#overview">排行概览</a> · <a href="#tiers">分级概览</a> · <a href="#methodology">排名规则</a> · <a href="#data">数据与声明</a></p>
 
 <a id="overview"></a>
 ## ✨ 排行概览
 
-本项目用于集中整理面向国内用户的 GPT API 中转服务信息，方便对比**站点入口、标示倍率、号池类型、智商测试通过率及官转等级**，并为后续公开、可复现的测试提供统一入口。
+本榜收录 **84 个中转站**，对比 **GPT 6.2 Sol**、**GPT 6.3 Astra** 和 **Claude Opus 5.5** 的按量计费价格。
+
+价格按**每百万Token的美元金额**列出，斜线左侧为输入价，右侧为输出价。
+| GPT 6.2 Sol  官方原价 | 每百万Token输入 **2 美元**，输出 **10 美元**。 |
+| GPT 6.3 Astra  官方原价 | 每百万Token输入 **8 美元**，输出 **40 美元**。 |
+| Claude Opus 5.5  官方原价 | 每百万Token输入 **4 美元**，输出 **20 美元**。 |
+
+收录免费，排名不接受付费调整。
 
 <a id="tiers"></a>
 ## 分级概览
 
-| 等级 | 名次区间 | 站点数 | 快速跳转 |
-|:---:|:---:|---:|:---:|
-| 🏆 **夯** | 1–6 | 6 | [查看列表](#hang) |
-| 🥇 **优秀** | 7–24 | 18 | [查看列表](#excellent) |
-| 🥈 **良好** | 25–39 | 15 | [查看列表](#good) |
-| 🥉 **一般** | 40–60 | 21 | [查看列表](#average) |
-| ⚠️ **较差** | 61–96 | 36 | [查看列表](#below-average) |
-| 🚨 **慎用** | 97–150 | 54 | [查看列表](#caution) |
+| 档位 | 分级标准 | 名次 | 站点数 |
+|:---|:---|:---:|---:|
+| [🏆 性价比最佳](#tier1) | ✅ 模型核验 **真实** · 🏅 用户评分 **9-10分** · 🚀 缓存命中率 **95%–99%** | 01–13 | 13 |
+| [🥇 性价比很高](#tier2) | ✅ 模型核验 **真实** · 🏅 用户评分 **9-10分** · ⚡ 缓存命中率 **90%–95%** | 14–26 | 13 |
+| [🥈 表现稳健](#tier3) | ✅ 模型核验 **真实** · 👍 用户评分 **8-9分** · ⚡ 缓存命中率 **85%–90%** | 27–42 | 16 |
+| [🥉 待定](#tier4) | ⏳ 模型核验 **待定** · 👍 用户评分 **8-9分** · ⚡ 缓存命中率 **85%–90%** | 43–48 | 6 |
+| [⚠️ 重点观察](#tier5) | ⏳ 模型核验 **待定** · 👍 用户评分 **7-8分** · 📊 缓存命中率 **80%–85%** | 49 | 1 |
+| [🚨 谨慎使用](#tier6) | ⏳ 模型核验 **待定** · ⚖️ 用户评分 **6-7分** · 📊 缓存命中率 **80%–85%** | 50–84 | 35 |
 
-**快速导航：** [🏆 夯](#hang) · [🥇 优秀](#excellent) · [🥈 良好](#good) · [🥉 一般](#average) · [⚠️ 较差](#below-average) · [🚨 慎用](#caution)
-
----
-
-## 📋 全部站点
-
-<a id="hang"></a>
-### 🏆 夯 · TOP 1–6
-
-<details open>
-<summary><b>展开 / 收起 夯组（6 个站点）</b> · 原始名单第 1–6 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **001** | **Pro-AI** | `0.24×` | 99% | 真实 | 97% | Pro 200-500号池 | [https://pro-ai.cc/](https://pro-ai.cc/) |
-| **002** | **API Station** | `0.198×` | 99% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
-| **003** | **StarLink API** | `0.35×` | 99% | 真实 | 92% | Pro 100-500 号池 | [https://sub.chancexj.com](https://sub.chancexj.com) |
-| **004** | **PuLuAI** | `0.35×` | 99% | 真实 | 91% | Plus/Pro 100-500号池 | [https://www.puluai.com](https://www.puluai.com) |
-| **005** | **云间API** | `0.35×` | 98% | 真实 | 91% | Plus/Pro 200-500号池 | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
-| **006** | **RunAPI** | `0.5×` | 98% | 真实 | 90% | Plus/Pro 100-500号池 | [https://runapi.host](https://runapi.host) |
-
-</details>
-
-<a id="excellent"></a>
-### 🥇 优秀 · TOP 7–24
-
-<details open>
-<summary><b>展开 / 收起 优秀组（18 个站点）</b> · 原始名单第 7–24 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **007** | **NovaMesh AI** | `0.664×` | 97% | 真实 | 89% | Plus/Pro 100-200号池 | [https://panel.model-port.xyz](https://panel.model-port.xyz) |
-| **008** | **Sunrouter** | `0.66×` | 97% | 真实 | 86% | Plus/Pro 200号池 | [https://uxde.de](https://uxde.de) |
-| **009** | **APINebula** | `0.39×` | 97% | 真实 | 91% | Plus/Pro 100-500号池 | [https://apinebula.ai](https://apinebula.ai) |
-| **010** | **维塔斯 AI** | `1×` | 97% | 真实 | 94% | Pro 100-500号池 | [https://aiwts.com](https://aiwts.com) |
-| **011** | **SSSAICode** | `0.4×` | 97% | 真实 | 81% | Pro 100-200号池 | [https://sssaiapi.com](https://sssaiapi.com) |
-| **012** | **Giao** | `0.45×` | 97% | 真实 | 80% | Pro 100-500号池 | [https://giaolink.com](https://giaolink.com) |
-| **013** | **Lever AI** | `0.35×` | 97% | 真实 | 91% | Plus/Pro 200-200号池 | [https://leverai.net](https://leverai.net) |
-| **014** | **叮咚鸡** | `0.8×` | 96% | 真实 | 89% | Plus/Pro 200号池 | [https://api.nionio2026.xyz](https://api.nionio2026.xyz) |
-| **015** | **OmniaKey** | `0.76×` | 96% | 真实 | 89% | Plus/Pro 100-500号池 | [https://omniakey.com](https://omniakey.com) |
-| **016** | **RouteEasy** | `0.3×` | 96% | 真实 | 95% | Plus/Pro 200号池 | [https://api.routeeasy.ai](https://api.routeeasy.ai) |
-| **017** | **LinkAI** | `0.4×` | 96% | 真实 | 83% | Plus 号池 | [https://linkai.pics](https://linkai.pics) |
-| **018** | **CoreCode** | `0.7×` | 96% | 真实 | 92% | Pro 100-200号池 | [https://corecode.live](https://corecode.live) |
-| **019** | **三头牛** | `1.36×` | 96% | 真实 | 95% | Plus 号池 | [https://36niu.com](https://36niu.com) |
-| **020** | **Ofapp API** | `0.5×` | 96% | 真实 | 85% | Pro 100-200号池 | [https://api.ofapp.cn](https://api.ofapp.cn) |
-| **021** | **LinksAPI** | `0.55×` | 95% | 真实 | 84% | Plus/Pro 100-500号池 | [https://linksapi.cn](https://linksapi.cn) |
-| **022** | **ClaudeHub** | `0.3×` | 95% | 真实 | 89% | Plus/Pro 100-500号池 | [https://qinzhiai.com](https://qinzhiai.com) |
-| **023** | **SongSong AI** | `0.25×` | 95% | 真实 | 84% | Plus/Pro 100-500号池 | [https://ai.songsongcard.shop](https://ai.songsongcard.shop) |
-| **024** | **球球Token** | `0.4×` | 95% | 真实 | 87% | Plus 号池 | [https://qiuqiutoken.net](https://qiuqiutoken.net) |
-
-</details>
-
-
-<a id="good"></a>
-### 🥈 良好 · TOP 25–39
-
-<details open>
-<summary><b>展开 / 收起 良好组（15 个站点）</b> · 原始名单第 25–39 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **025** | **FastAI** | `0.3×` | 94% | 真实 | 85% | Pro 100-500号池 | [https://www.fastaitoken.com](https://www.fastaitoken.com) |
-| **026** | **Feng API** | `0.3×` | 94% | 真实 | 86% | Pro 号池 | [https://api.feng.cx](https://api.feng.cx) |
-| **027** | **LV Ping** | `0.3×` | 94% | 真实 | 83% | Pro 100-500号池 | [https://api.lvping.cloud](https://api.lvping.cloud) |
-| **028** | **Pdh API** | `0.25×` | 94% | 大概率 | 84% | Plus/Pro 号池 | [https://pdhlzy.com](https://pdhlzy.com) |
-| **029** | **KuaiAPI** | `0.3×` | 94% | 大概率 | 82% | Plus/Pro 100-500号池 | [https://kuaiapi.net](https://kuaiapi.net) |
-| **030** | **boxying** | `0.3×` | 93% | 大概率 | 82% | Plus 号池 | [https://boxying.com](https://boxying.com) |
-| **031** | **AiXor** | `0.3×` | 91% | 大概率 | 82% | Pro 号池 | [https://aixor.org](https://aixor.org) |
-| **032** | **小护** | `0.3×` | 91% | 大概率 | 83% | Plus/Pro 号池 | [https://new.vethra.top](https://new.vethra.top) |
-| **033** | **Future API** | `0.2×` | 91% | 大概率 | 84% | Pro 100-500号池 | [https://futureapi.top](https://futureapi.top) |
-| **034** | **CCTQ** | `0.2×` | 91% | 大概率 | 85% | Plus/Pro 号池 | [https://cctq.ai](https://cctq.ai) |
-| **035** | **TokenFlux** | `0.2×` | 90% | 大概率 | 83% | Plus/Pro 号池 | [https://tokenflux.cloud](https://tokenflux.cloud) |
-| **036** | **TokenSupply** | `0.2×` | 90% | 大概率 | 89% | Pro 100-500号池 | [https://www.tokensupply.net](https://www.tokensupply.net) |
-| **037** | **UU API** | `0.2×` | 90% | 大概率 | 85% | Plus/Pro 100-500号池 | [https://uuapi.io](https://uuapi.io) |
-| **038** | **词元树** | `0.2×` | 90% | 大概率 | 89% | Plus/Pro 号池 | [https://aitreez.com](https://aitreez.com) |
-| **039** | **卡皮巴拉API** | `0.3×` | 90% | 大概率 | 90% | Pro 100-500号池 | [https://kapibala.asia](https://kapibala.asia) |
-
-</details>
-
-<a id="average"></a>
-### 🥉 一般 · TOP 40–60
-
-<details open>
-<summary><b>展开 / 收起 一般组（21 个站点）</b> · 原始名单第 40–60 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **040** | **API VibeCoding** | `0.15×` | 58% | 大概率 | 82% | Pro 100-500号池 | [https://apiclaude.cc](https://apiclaude.cc) |
-| **041** | **科圆API** | `0.15×` | 56% | 大概率 | 82% | Plus/Pro 100-500号池 | [https://newapi.ailyyzdk.xyz](https://newapi.ailyyzdk.xyz) |
-| **042** | **Meinianda AI** | `0.12×` | 56% | 大概率 | 85% | Pro 号池 | [https://meinianda.top](https://meinianda.top) |
-| **043** | **VM2** | `0.12×` | 55% | 大概率 | 91% | Plus/Pro 号池 | [https://vm2.pro](https://vm2.pro) |
-| **044** | **EthanCode** | `0.13×` | 54% | 大概率 | 91% | Plus/Pro 100-500号池 | [https://api.ethancode.xyz](https://api.ethancode.xyz) |
-| **045** | **deepkey** | `0.12×` | 53% | 大概率 | 84% | Plus/Pro 号池 | [https://deepkey.top](https://deepkey.top) |
-| **046** | **Model Gate** | `0.18×` | 52% | 大概率 | 88% | Pro 号池 | [https://modelgate.app](https://modelgate.app) |
-| **047** | **Claude API** | `0.15×` | 52% | 大概率 | 95% | Plus 号池 | [https://claude-api.org](https://claude-api.org) |
-| **048** | **CaMeL ToB** | `0.17×` | 48% | 大概率 | 92% | Pro 号池 | [https://b.kr777.top](https://b.kr777.top) |
-| **049** | **luchikey** | `0.12×` | 48% | 大概率 | 83% | Pro 号池 | [https://sub2api.luchikey.com](https://sub2api.luchikey.com) |
-| **050** | **BMCCA** | `0.14×` | 47% | 大概率 | 85% | Plus/Pro 号池 | [https://cca.maya.today](https://cca.maya.today) |
-| **051** | **H API** | `0.18×` | 46% | 大概率 | 92% | Pro 号池 | [https://hapiopen.cc](https://hapiopen.cc) |
-| **052** | **OpenOx** | `0.12×` | 46% | 大概率 | 89% | Plus/Pro 号池 | [https://openox.tech](https://openox.tech) |
-| **053** | **MaiAI** | `0.15×` | 45% | 大概率 | 95% | Plus/Pro 号池 | [https://maiai.ai](https://maiai.ai) |
-| **054** | **xmapi** | `0.15×` | 45% | 大概率 | 86% | Plus/Pro 100-500号池 | [https://code.xmapi.cc](https://code.xmapi.cc) |
-| **055** | **YUapi** | `0.13×` | 44% | 大概率 | 90% | Plus/Pro 号池 | [https://api.yuaiapi.com](https://api.yuaiapi.com) |
-| **056** | **Sub2API** | `0.15×` | 42% | 大概率 | 80% | Plus/Pro 100-500号池 | [https://api.247kan.com](https://api.247kan.com) |
-| **057** | **星舟API** | `0.16×` | 41% | 大概率 | 92% | Pro 号池 | [https://ai.070798.xyz](https://ai.070798.xyz) |
-| **058** | **API BASIS** | `0.14×` | 41% | 大概率 | 91% | Plus/Pro 号池 | [https://apibasis.com](https://apibasis.com) |
-| **059** | **Xinyue AI** | `0.13×` | 41% | 大概率 | 86% | Plus/Pro 100-500号池 | [https://xinyue.mom](https://xinyue.mom) |
-| **060** | **YouPai API** | `0.15×` | 40% | 大概率 | 93% | Plus 号池 | [https://console.youpai.de](https://console.youpai.de) |
-
-<details open>
-
-<a id="below-average"></a>
-### ⚠️ 较差 · TOP 61–96
-
-<details>
-<summary><b>展开 / 收起 较差组（36 个站点）</b> · 原始名单第 61–96 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **061** | **UoCode** | `0.18×` | 39% | 大概率 | 91% | Pro 号池 | [https://www.aitoke.top](https://www.aitoke.top) |
-| **062** | **神盾 API** | `0.12×` | 39% | 大概率 | 93% | Plus/Pro 100-500号池 | [https://shendun.vip](https://shendun.vip) |
-| **063** | **2xapi** | `0.12×` | 38% | 大概率 | 94% | Plus/Pro 号池 | [https://2xapi.com](https://2xapi.com) |
-| **064** | **1024 TOKEN** | `0.12×` | 37% | 大概率 | 80% | Plus/Pro 号池 | [https://api.1024token.xyz](https://api.1024token.xyz) |
-| **065** | **Top-API** | `0.136×` | 37% | 大概率 | 87% | Plus/Pro 号池 | [https://api-top.com](https://api-top.com) |
-| **066** | **Ruoli API** | `0.16×` | 36% | 大概率 | 89% | Plus/Pro 100-500号池 | [https://ruoli.dev](https://ruoli.dev) |
-| **067** | **Hi-Code** | `0.13×` | 35% | 大概率 | 88% | Pro 号池 | [https://hi-code.cc](https://hi-code.cc) |
-| **068** | **AceAI** | `0.15×` | 34% | 大概率 | 85% | Plus/Pro 号池 | [https://api-cn.aceai.space](https://api-cn.aceai.space) |
-| **069** | **LingYiCai** | `0.18×` | 33% | 大概率 | 85% | Plus/Pro 100-500号池 | [https://new.lingyicai.xyz](https://new.lingyicai.xyz) |
-| **070** | **SpectraRouter** | `0.15×` | 33% | 大概率 | 83% | Plus/Pro 100-500号池 | [https://api.l4dder.dpdns.org](https://api.l4dder.dpdns.org) |
-| **071** | **天枢** | `0.18×` | 32% | 大概率 | 88% | Pro 号池 | [https://tian-shu.org](https://tian-shu.org) |
-| **072** | **苹果社区AI** | `0.11×` | 30% | 大概率 | 85% | Plus/Pro 号池 | [https://api.mcapple.top](https://api.mcapple.top) |
-| **073** | **DuckCoding** | `0.1×` | 30% | 大概率 | 89% | Plus/Pro 号池 | [https://www.duckcoding.ai](https://www.duckcoding.ai) |
-| **074** | **GreatWall Link** | `0.1×` | 29% | 大概率 | 82% | Plus/Pro 号池 | [https://greatwalllink.top](https://greatwalllink.top) |
-| **075** | **DragonAPI** | `0.1×` | 28% | 大概率 | 90% | Plus/Pro 号池 | [https://newapi.dragon3api.com](https://newapi.dragon3api.com) |
-| **076** | **MiloRouter** | `0.1×` | 28% | 大概率 | 81% | Pro 号池 | [https://milorouter.com](https://milorouter.com) |
-| **077** | **MollyCloud** | `0.1×` | 28% | 大概率 | 86% | Plus 号池 | [https://mollycloud.cn](https://mollycloud.cn) |
-| **078** | **ZLKpro API** | `0.1×` | 27% | 大概率 | 90% | Plus/Pro 号池 | [https://zlkpro.tech](https://zlkpro.tech) |
-| **079** | **星枢 AI** | `0.1×` | 27% | 大概率 | 95% | Plus/Pro 号池 | [https://claudeaihub.cloud](https://claudeaihub.cloud) |
-| **080** | **Noot AI** | `0.1×` | 27% | 大概率 | 91% | Plus/Pro 号池 | [https://noot.top](https://noot.top) |
-| **081** | **Senera API** | `0.1×` | 27% | 大概率 | 89% | Plus 号池 | [https://chat.senerapi.com](https://chat.senerapi.com) |
-| **082** | **IP233** | `0.09×` | 26% | 大概率 | 81% | Plus/Pro 号池 | [https://sub.ip233.com](https://sub.ip233.com) |
-| **083** | **RightCode** | `0.08×` | 26% | 大概率 | 93% | Plus/Pro 号池 | [https://right.codes](https://right.codes) |
-| **084** | **API-Paths** | `0.1×` | 26% | 可疑 | 91% | Plus 号池 | [https://apipaths.com](https://apipaths.com) |
-| **085** | **Longent** | `0.1×` | 26% | 可疑 | 85% | Plus 号池 | [https://longent.tech](https://longent.tech) |
-| **086** | **Orbelis** | `0.1×` | 25% | 可疑 | 86% | Pro 号池 | [https://nova.vcrauo.com](https://nova.vcrauo.com) |
-| **087** | **BearLab AI** | `0.1×` | 25% | 可疑 | 95% | Plus/Pro 100-500号池 | [https://bearlab.space](https://bearlab.space) |
-| **088** | **OpenLux** | `0.1×` | 25% | 可疑 | 95% | Plus/Pro 号池 | [https://api.openlux.ai](https://api.openlux.ai) |
-| **089** | **BuaGa API** | `0.11×` | 23% | 可疑 | 82% | Plus/Pro 号池 | [https://buaga.dpdns.org](https://buaga.dpdns.org) |
-| **090** | **NikoAPI** | `0.1×` | 23% | 可疑 | 95% | Plus/Pro 号池 | [https://nikoapi.xyz](https://nikoapi.xyz) |
-| **091** | **TonkicAPI中转** | `0.1×` | 23% | 可疑 | 86% | Pro 号池 | [https://tonkic.opik.net](https://tonkic.opik.net) |
-| **092** | **银子 API** | `0.1×` | 22% | 可疑 | 84% | Plus 号池 | [https://api.yinziapi.top](https://api.yinziapi.top) |
-| **093** | **顾得API** | `0.1×` | 21% | 可疑 | 87% | Plus/Pro 号池 | [https://api.llmgw.xyz](https://api.llmgw.xyz) |
-| **094** | **MeMe API** | `0.1×` | 21% | 可疑 | 82% | Pro 号池 | [https://memeapi.top](https://memeapi.top) |
-| **095** | **Token King** | `0.1×` | 21% | 可疑 | 95% | Pro 号池 | [https://tokenking.cc.cd](https://tokenking.cc.cd) |
-| **096** | **Pro API** | `0.1×` | 20% | 可疑 | 90% | Pro 号池 | [https://newapi.prorisehub.com](https://newapi.prorisehub.com) |
-
-</details>
-
-<a id="caution"></a>
-### 🚨 慎用 · TOP 97–150
-
-<details open>
-<summary><b>展开 / 收起 慎用组（54 个站点）</b> · 原始名单第 97–150 名</summary>
-
-| 排名 | 站点名称 | 标示倍率 | 智商测试通过率 | 官转等级 | 缓存命中率 | 号池类型 | 官网 |
-|:---:|:---|---:|---:|---:|---:|:---|:---:|
-| **097** | **New API (xinfeng)** | `0.1×` | 19% | 可疑 | 77% | Plus/Pro 号池 | [https://xinfeng.best](https://xinfeng.best) |
-| **098** | **PureAI** | `0.1×` | 19% | 可疑 | 77% | Plus/Pro 号池 | [https://api.pureai.ink](https://api.pureai.ink) |
-| **099** | **Pixel API** | `0.1×` | 19% | 可疑 | 77% | Pro 号池 | [https://api.ai-pixel.online](https://api.ai-pixel.online) |
-| **100** | **Ai777** | `0.1×` | 19% | 可疑 | 78% | Plus/Pro 号池 | [https://ai777.ai](https://ai777.ai) |
-| **101** | **Hello-Code** | `0.1×` | 18% | 可疑 | 74% | Plus 号池 | [https://hello-code.cn](https://hello-code.cn) |
-| **102** | **深流 API** | `0.1×` | 18% | 可疑 | 81% | Plus 号池 | [https://api.deepflowapi.com](https://api.deepflowapi.com) |
-| **103** | **Sidrune AI** | `0.1×` | 17% | 可疑 | 70% | Plus/Pro 号池 | [https://cn.sidrune.ai](https://cn.sidrune.ai) |
-| **104** | **圣诞老人AI** | `0.1×` | 17% | 可疑 | 73% | Plus/Pro 号池 | [https://sd.santaa.ai](https://sd.santaa.ai) |
-| **105** | **AIAPIBANK** | `0.1×` | 17% | 可疑 | 75% | Plus/Pro 号池 | [https://aiapibank.com](https://aiapibank.com) |
-| **106** | **Coder API** | `0.1×` | 17% | 可疑 | 76% | Pro 号池 | [https://api1.qlhazycoder.top](https://api1.qlhazycoder.top) |
-| **107** | **CodeKey** | `0.1×` | 16% | 可疑 | 81% | Pro 号池 | [https://codekey.ai](https://codekey.ai) |
-| **108** | **HaHa Code** | `0.1×` | 16% | 可疑 | 80% | Pro 号池 | [https://hahacode.com](https://hahacode.com) |
-| **109** | **OnlyCode** | `0.1×` | 15% | 可疑 | 80% | Plus/Pro 号池 | [https://ai.realseek.wiki](https://ai.realseek.wiki) |
-| **110** | **ZhongY API** | `0.1×` | 15% | 可疑 | 73% | Plus/Pro 号池 | [https://ai.zhongygod.com](https://ai.zhongygod.com) |
-| **111** | **MindDeck API** | `0.1×` | 15% | 可疑 | 81% | Pro 号池 | [https://api.mindeck.cloud](https://api.mindeck.cloud) |
-| **112** | **可乐AI** | `0.1×` | 14% | 可疑 | 71% | Plus/Pro 号池 | [https://code28.ccwu.cc](https://code28.ccwu.cc) |
-| **113** | **ACEO AI** | `0.1×` | 14% | 可疑 | 72% | Plus/Pro 号池 | [https://aceoai.com](https://aceoai.com) |
-| **114** | **StrongApi** | `0.1×` | 14% | 可疑 | 70% | Plus 号池 | [https://api.strong-api.top](https://api.strong-api.top) |
-| **115** | **AI算力超市** | `0.1×` | 13% | 可疑 | 70% | Plus/Pro 号池 | [https://aiapi.market](https://aiapi.market) |
-| **116** | **Prinput** | `0.1×` | 13% | 可疑 | 82% | Plus/Pro 号池 | [https://prinput.top](https://prinput.top) |
-| **117** | **河图** | `0.1×` | 12% | 可疑 | 72% | Plus/Pro 号池 | [https://api.hetune.top](https://api.hetune.top) |
-| **118** | **10dian-API企业台** | `0.1×` | 12% | 可疑 | 74% | Pro 号池 | [https://newcy.10dianai.com](https://newcy.10dianai.com) |
-| **119** | **1pkAPI** | `0.1×` | 12% | 可疑 | 82% | Plus/Pro 号池 | [https://1pkapi.com](https://1pkapi.com) |
-| **120** | **CVAPI** | `0.1×` | 12% | 可疑 | 77% | Plus 号池 | [https://cvapi.vip](https://cvapi.vip) |
-| **121** | **Sixoner AI** | `0.11×` | 11% | 可疑 | 75% | Pro 号池 | [https://api.sixoner.com](https://api.sixoner.com) |
-| **122** | **AIGC Pro** | `0.11×` | 10% | 可疑 | 82% | Plus/Pro 号池 | [https://eo.aigcpro.org](https://eo.aigcpro.org) |
-| **123** | **KCneAPI** | `0.11×` | 10% | 可疑 | 70% | Plus/Pro 号池 | [https://api.kcne.top](https://api.kcne.top) |
-| **124** | **汇取云** | `0.1×` | 10% | 不符 | 76% | Plus/Pro 号池 | [https://api.bjhuiqu.net](https://api.bjhuiqu.net) |
-| **125** | **Kun-Api** | `0.1×` | 10% | 不符 | 76% | Plus 号池 | [https://kunkun666.com](https://kunkun666.com) |
-| **126** | **AseaAPI** | `0.1×` | 10% | 不符 | 73% | Pro 号池 | [https://open.asea.love](https://open.asea.love) |
-| **127** | **SEEingLab** | `0.1×` | 10% | 不符 | 80% | Pro 号池 | [https://seeinglab.top](https://seeinglab.top) |
-| **128** | **AI-ONE** | `0.1×` | 9% | 不符 | 76% | Plus 号池 | [https://ai-one.vip](https://ai-one.vip) |
-| **129** | **怪兽Chat** | `0.1×` | 9% | 不符 | 76% | Plus/Pro 号池 | [https://chat.openapi.wang](https://chat.openapi.wang) |
-| **130** | **6345ywz API** | `0.1×` | 9% | 不符 | 80% | Plus/Pro 号池 | [https://api.6345ywz.cn](https://api.6345ywz.cn) |
-| **131** | **Nexus** | `0.1×` | 8% | 不符 | 81% | Pro 号池 | [https://nexusone.chat](https://nexusone.chat) |
-| **132** | **Twinkle Model** | `0.1×` | 7% | 不符 | 77% | Plus/Pro 号池 | [https://big-model.smart-agi.com](https://big-model.smart-agi.com) |
-| **133** | **Gulie-API** | `0.1×` | 7% | 不符 | 76% | Plus/Pro 号池 | [https://gulieapi.top](https://gulieapi.top) |
-| **134** | **蹬友之家** | `0.1×` | 7% | 不符 | 79% | Plus/Pro 号池 | [https://new.984275579.xyz](https://new.984275579.xyz) |
-| **135** | **THQ API** | `0.1×` | 4% | 不符 | 77% | Plus/Pro 号池 | [https://sub.thqllm.com](https://sub.thqllm.com) |
-| **136** | **Die Ge** | `0.09×` | 4% | 不符 | 76% | Plus 号池 | [https://diegeai.com](https://diegeai.com) |
-| **137** | **AIPlaceer** | `0.1×` | 4% | 不符 | 70% | Pro 号池 | [https://aiplaceer.com](https://aiplaceer.com) |
-| **138** | **Pipio** | `0.1×` | 4% | 不符 | 80% | Plus 号池 | [https://pipio.dev](https://pipio.dev) |
-| **139** | **羚羊AI** | `0.1×` | 4% | 不符 | 82% | Pro 号池 | [https://mv88.cn](https://mv88.cn) |
-| **140** | **Z-API** | `0.1×` | 3% | 不符 | 73% | Plus/Pro 号池 | [https://api.zicc.cc](https://api.zicc.cc) |
-| **141** | **Seven AI** | `0.1×` | 2% | 不符 | 80% | Plus/Pro 号池 | [https://sevxn.xyz](https://sevxn.xyz) |
-| **142** | **Yan AI** | `0.1×` | 2% | 不符 | 78% | Plus/Pro 号池 | [https://yanai.it.com](https://yanai.it.com) |
-| **143** | **BeeHears** | `0.1×` | 2% | 不符 | 78% | Pro 号池 | [https://ai.beehears.com](https://ai.beehears.com) |
-| **144** | **8888 Api** | `0.1×` | 2% | 不符 | 71% | Plus/Pro 号池 | [https://8888.name](https://8888.name) |
-| **145** | **codex666ai** | `0.11×` | 1% | 不符 | 71% | Plus/Pro 号池 | [https://api.codex666ai.com](https://api.codex666ai.com) |
-| **146** | **32768 AI** | `0.1×` | 1% | 不符 | 70% | Plus/Pro 号池 | [https://ai.32768.top](https://ai.32768.top) |
-| **147** | **极客API** | `0.1×` | 1% | 不符 | 75% | Plus/Pro 号池 | [https://xckjj.com](https://xckjj.com) |
-| **148** | **ahaoAPI** | `0.1×` | 1% | 不符 | 80% | Pro 号池 | [https://ahao.online](https://ahao.online) |
-| **149** | **Pudport Token** | `0.1×` | 1% | 不符 | 79% | Plus 号池 | [https://token.pudport.com](https://token.pudport.com) |
-| **150** | **汪汪の中转站** | `0.1×` | 1% | 不符 | 72% | Pro 号池 | [https://api.hyhawang.com](https://api.hyhawang.com) |
-
-</details>
+**快速导航：** [🏆 性价比最佳](#tier1) · [🥇 性价比很高](#tier2) · [🥈 表现稳健](#tier3) · [🥉 待定](#tier4) · [⚠️ 重点观察](#tier5) · [🚨 谨慎使用](#tier6)
 
 ---
 
-## 📌 数据与利益声明
+## 📋 全部中转站
 
-- **更新频率**：榜单每周复核，页面顶部标注最近一次更新日期。
-- **数据口径**：倍率为各家标示值；智商测试通过率、缓存命中率、号池类型来自公开信息与社区实测，非官方审计。
-- **利益声明**：本项目自营中转服务（排名第 003），**榜单收录免费，不接受付费改排名**。任何站点均可通过 Issue 申请收录或申诉数据。
-- **可复现**：欢迎提交你自己的实测记录，我们会标注来源与测试时间后修正。
+<a id="tier1"></a>
+### 🏆 性价比最佳 · 第 01–13 名
+
+<details open>
+<summary><b>展开／收起「性价比最佳」（13 个中转站）</b> · 第 01–13 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>01</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Pro-AI</h3><p><strong><a href="https://www.pro-ai.cc/">www.pro-ai.cc</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.072 / $0.36</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">96.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.288 / $1.44</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">96.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.2152 / $1.076</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.62%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>02</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>RouteEasy</h3><p><strong><a href="https://www.api.routeeasy.ai">www.api.routeeasy.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.09 / $0.45</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">95.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.36 / $1.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">95.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.3004 / $1.502</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">92.49%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>03</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Aiberm</h3><p><strong><a href="https://www.aiberm.com">www.aiberm.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.26 / $1.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.04 / $5.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.4296 / $2.148</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">89.26%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>04</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>UnoRouter</h3><p><strong><a href="https://www.unorouter.com">www.unorouter.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.28 / $1.40</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">86.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.12 / $5.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">86.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.5716 / $2.858</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.71%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>05</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>AIMaker</h3><p><strong><a href="https://www.aimaker.cloud">www.aimaker.cloud</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.32 / $1.59</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">84.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.272 / $6.36</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">84.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.654 / $3.27</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.65%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>06</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>API Token Route</h3><p><strong><a href="https://www.apitokenroute.com">www.apitokenroute.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.32 / $1.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">84.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.28 / $6.40</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">84.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.7456 / $3.728</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">81.36%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>07</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>airub</h3><p><strong><a href="https://www.airub.ru">www.airub.ru</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.33 / $1.63</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.304 / $6.52</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.8268 / $4.134</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">79.33%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>08</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>APIONE</h3><p><strong><a href="https://www.apione.ai/en">www.apione.ai/en</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.40 / $2.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$0.946 / $4.73</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">76.35%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>09</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>BeatAPI</h3><p><strong><a href="https://www.beatapi.io">www.beatapi.io</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.50 / $2.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.0172 / $5.086</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">74.57%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>10</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>AIGROW</h3><p><strong><a href="https://www.aigrow.gg/ai-api/">www.aigrow.gg/ai-api</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.50 / $2.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.0864 / $5.432</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">72.84%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>11</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>API429</h3><p><strong><a href="https://www.api429.com/en">www.api429.com/en</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.60 / $3.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.40 / $12.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.1744 / $5.872</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.64%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>12</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Kie AI</h3><p><strong><a href="https://www.kie.ai">www.kie.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.60 / $3.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.40 / $12.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.2676 / $6.338</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">68.31%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>13</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>AELDER</h3><p><strong><a href="https://www.aelder.dev">www.aelder.dev</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>🚀 缓存命中率 <strong>95%–99%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.70 / $3.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">65.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.80 / $14.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">65.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.3292 / $6.646</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">66.77%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+<a id="tier2"></a>
+### 🥇 性价比很高 · 第 14–26 名
+
+<details open>
+<summary><b>展开／收起「性价比很高」（13 个中转站）</b> · 第 14–26 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>14</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>PuLuAI</h3><p><strong><a href="https://www.puluai.com">www.puluai.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.106 / $0.53</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.424 / $2.12</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.4244 / $7.122</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">64.39%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>15</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Lever AI</h3><p><strong><a href="https://www.leverai.net">www.leverai.net</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.106 / $0.53</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.424 / $2.12</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.522 / $7.61</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">61.95%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>16</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>APINebula</h3><p><strong><a href="https://www.apinebula.ai">www.apinebula.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.118 / $0.59</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.472 / $2.36</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">94.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.5908 / $7.954</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">60.23%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>17</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>RunAPI</h3><p><strong><a href="https://www.runapi.host">www.runapi.host</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.152 / $0.76</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">92.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.608 / $3.04</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">92.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.6768 / $8.384</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">58.08%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>18</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CoreCode</h3><p><strong><a href="https://www.corecode.live">www.corecode.live</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.212 / $1.06</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">89.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.848 / $4.24</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">89.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.7476 / $8.738</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">56.31%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>19</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>AtmoRouter</h3><p><strong><a href="https://www.atmorouter.dev">www.atmorouter.dev</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.95 / $4.75</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">52.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$3.80 / $19.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">52.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.8004 / $9.002</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">54.99%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>20</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>APIPool</h3><p><strong><a href="https://www.apipool.dev">www.apipool.dev</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.8688 / $9.344</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">53.28%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>21</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CometAPI</h3><p><strong><a href="https://www.cometapi.com">www.cometapi.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$1.9476 / $9.738</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">51.31%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>22</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>PoYo API</h3><p><strong><a href="https://www.poyo.ai">www.poyo.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.0276 / $10.138</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">49.31%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>23</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>AltRouter</h3><p><strong><a href="https://www.altrouter.ai">www.altrouter.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.70 / $8.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.80 / $34.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.0932 / $10.466</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">47.67%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>24</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Ofox</h3><p><strong><a href="https://www.ofox.ai">www.ofox.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.70 / $8.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.80 / $34.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.1688 / $10.844</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">45.78%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>25</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>APISea</h3><p><strong><a href="https://www.apisea.ai/ru">www.apisea.ai/ru</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.76 / $8.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">12.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$7.04 / $35.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">12.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.2408 / $11.204</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">43.98%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>26</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>302.AI</h3><p><strong><a href="https://www.302.ai">www.302.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>🏅 用户评分 <strong>9-10分</strong><br>⚡ 缓存命中率 <strong>90%–95%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">与官方持平</td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$8.00 / $40.00</strong></td><td align="right" class="relay-discount">与官方持平</td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.2968 / $11.484</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">42.58%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+<a id="tier3"></a>
+### 🥈 表现稳健 · 第 27–42 名
+
+<details open>
+<summary><b>展开／收起「表现稳健」（16 个中转站）</b> · 第 27–42 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>27</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Ofapp API</h3><p><strong><a href="https://www.api.ofapp.cn">www.api.ofapp.cn</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.152 / $0.76</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">92.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.608 / $3.04</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">92.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.334 / $11.67</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">41.65%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>28</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OmniaKey</h3><p><strong><a href="https://www.omniakey.com">www.omniakey.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.23 / $1.15</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">88.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.92 / $4.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">88.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.3972 / $11.986</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">40.07%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>29</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Claudexia</h3><p><strong><a href="https://www.claudexia.tech">www.claudexia.tech</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.28 / $1.44</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">86.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.12 / $5.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">86.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.4512 / $12.256</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">38.72%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>30</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Codexy</h3><p><strong><a href="https://www.codexy.me/">www.codexy.me</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.30 / $1.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.20 / $6.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.512 / $12.56</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">37.20%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>31</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>GetAPI</h3><p><strong><a href="https://www.getapi.trade">www.getapi.trade</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.30 / $1.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.20 / $6.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.5556 / $12.778</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">36.11%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>32</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CheapAI</h3><p><strong><a href="https://www.cheapai.io">www.cheapai.io</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.34 / $1.70</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.36 / $6.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.6012 / $13.006</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">34.97%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>33</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CoreByte</h3><p><strong><a href="https://www.corebytecnologia.com">www.corebytecnologia.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.88 / $1.76</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">82.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.408 / $7.04</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">82.4%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.642 / $13.21</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">33.95%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>34</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CCode</h3><p><strong><a href="https://www.ccode.si">www.ccode.si</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.40 / $2.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.68 / $13.40</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">33.00%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>35</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>ClipRelay AI</h3><p><strong><a href="https://www.cliprelayai.com">www.cliprelayai.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.50 / $2.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.7268 / $13.634</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">31.83%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>36</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CheapGPT</h3><p><strong><a href="https://www.cheapgpt.ru">www.cheapgpt.ru</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.67 / $3.33</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">66.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.664 / $13.32</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">66.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.7688 / $13.844</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.78%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>37</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>BotHub</h3><p><strong><a href="https://www.bothub.chat/en">www.bothub.chat/en</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.31 / $6.55</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">34.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.24 / $26.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">34.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.7944 / $13.972</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.14%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>38</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>BetterToken</h3><p><strong><a href="https://www.bettertoken.ai/en/">www.bettertoken.ai/en</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.36 / $6.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">32.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.44 / $27.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">32.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.8324 / $14.162</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">29.19%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>39</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>HaryAI</h3><p><strong><a href="https://www.haryai.com/en">www.haryai.com/en</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.40 / $7.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.60 / $28.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.86 / $14.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">28.50%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>40</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CheapInference.dev</h3><p><strong><a href="https://www.cheapinference.dev">www.cheapinference.dev</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.888 / $14.44</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">27.80%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>41</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>GPTProto</h3><p><strong><a href="https://www.gptproto.com">www.gptproto.com</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.9256 / $14.628</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">26.86%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>42</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>BazaarLink</h3><p><strong><a href="https://www.bazaarlink.ai">www.bazaarlink.ai</a></strong></p><span class="relay-ratings">✅ 模型核验 <strong>真实</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.80 / $9.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">10.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$7.20 / $36.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">10.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.9584 / $14.792</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">26.04%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+<a id="tier4"></a>
+### 🥉 待定 · 第 43–48 名
+
+<details open>
+<summary><b>展开／收起「待定」（6 个中转站）</b> · 第 43–48 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>43</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>CCTQ</h3><p><strong><a href="https://www.cctq.ai">www.cctq.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.06 / $0.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.24 / $1.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$2.99 / $14.95</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">25.25%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>44</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>TokenSupply</h3><p><strong><a href="https://www.tokensupply.net">www.tokensupply.net</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.06 / $0.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.24 / $1.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.0264 / $15.132</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">24.34%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>45</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>UU API</h3><p><strong><a href="https://www.uuapi.io">www.uuapi.io</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.06 / $0.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.24 / $1.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.0648 / $15.324</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">23.38%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>46</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>KeyVia</h3><p><strong><a href="https://www.keyvia.cc/en">www.keyvia.cc/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.30 / $1.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.20 / $6.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">85.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.0944 / $15.472</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">22.64%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>47</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>HiAPI</h3><p><strong><a href="https://www.hiapi.ai/en">www.hiapi.ai/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.50 / $2.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.1248 / $15.624</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">21.88%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>48</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Kredit.ai.id</h3><p><strong><a href="https://www.kredit.ai.id">www.kredit.ai.id</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>8-9分</strong><br>⚡ 缓存命中率 <strong>85%–90%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.54 / $2.69</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">73.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.152 / $10.76</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">73.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.1584 / $15.792</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">21.04%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+<a id="tier5"></a>
+### ⚠️ 重点观察 · 第 49 名
+
+<details open>
+<summary><b>展开／收起「重点观察」（1 个中转站）</b> · 第 49 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>49</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Kunavo</h3><p><strong><a href="https://www.kunavo.com">www.kunavo.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>👍 用户评分 <strong>7-8分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.80 / $4.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">60.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$3.20 / $16.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">60.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.1896 / $15.948</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.26%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+<a id="tier6"></a>
+### 🚨 谨慎使用 · 第 50–84 名
+
+<details open>
+<summary><b>展开／收起「谨慎使用」（35 个中转站）</b> · 第 50–84 名</summary>
+
+<table class="relay-table">
+<thead><tr><th scope="col" align="center">排名</th><th scope="col" align="left">网站</th><th scope="col" align="left">模型</th><th scope="col" align="right">实际价格（输入／输出）</th><th scope="col" align="right" class="list-price">与官方价相比</th></tr></thead>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>50</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>IP233</h3><p><strong><a href="https://www.sub.ip233.com">www.sub.ip233.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.028 / $0.14</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.6%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.112 / $0.56</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.6%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.2068 / $16.034</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">19.83%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>51</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>GreatWall Link</h3><p><strong><a href="https://www.greatwalllink.top">www.greatwalllink.top</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.03 / $0.15</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.12 / $0.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.23 / $16.15</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">19.25%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>52</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>MiloRouter</h3><p><strong><a href="https://www.milorouter.com">www.milorouter.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.03 / $0.15</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.12 / $0.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.25 / $16.25</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">18.75%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>53</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>MeMe API</h3><p><strong><a href="https://www.memeapi.top">www.memeapi.top</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.03 / $0.15</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.12 / $0.60</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.2712 / $16.356</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">18.22%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>54</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>BuaGa API</h3><p><strong><a href="https://www.buaga.dpdns.org">www.buaga.dpdns.org</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.034 / $0.17</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.3%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.136 / $0.68</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.3%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.294 / $16.47</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">17.65%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>55</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>deepkey</h3><p><strong><a href="https://www.deepkey.top">www.deepkey.top</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.036 / $0.18</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.2%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.144 / $0.72</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">98.2%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.3168 / $16.584</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">17.08%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>56</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>API VibeCoding</h3><p><strong><a href="https://www.apiclaude.cc">www.apiclaude.cc</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.046 / $0.23</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.184 / $0.92</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.344 / $16.72</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">16.40%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>57</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Sub2API</h3><p><strong><a href="https://www.api.247kan.com">www.api.247kan.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.046 / $0.23</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.184 / $0.92</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.3624 / $16.812</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.94%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>58</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>SpectraRouter</h3><p><strong><a href="https://www.api.l4dder.dpdns.org">www.api.l4dder.dpdns.org</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.046 / $0.23</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.184 / $0.92</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">97.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.3828 / $16.914</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">15.43%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>59</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>SU8 Codes</h3><p><strong><a href="https://www.su8.codes">www.su8.codes</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.24 / $1.19</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">88.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.952 / $4.76</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">88.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.404 / $17.02</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">14.90%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>60</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>MidRelay</h3><p><strong><a href="https://www.midrelay.com/en">www.midrelay.com/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.25 / $1.24</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.6%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$0.992 / $4.96</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.6%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.4228 / $17.114</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">14.43%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>61</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>WISA</h3><p><strong><a href="https://www.askwisa.com">www.askwisa.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.26 / $1.30</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.04 / $5.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">87.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.4364 / $17.182</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">14.09%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>62</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Void API</h3><p><strong><a href="https://www.void-api.tech">www.void-api.tech</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.32 / $1.62</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.8%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.296 / $6.48</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">83.8%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.4504 / $17.252</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">13.74%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>63</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OpenCheap</h3><p><strong><a href="https://www.opencheap.si">www.opencheap.si</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.40 / $1.98</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.2%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.584 / $7.92</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.2%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.4668 / $17.334</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">13.33%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>64</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>MYUSAPI</h3><p><strong><a href="https://www.myusapi.com/en">www.myusapi.com/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.40 / $2.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.4804 / $17.402</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">12.99%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>65</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>ToAPIs</h3><p><strong><a href="https://www.toapis.com">www.toapis.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.40 / $2.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">80.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.494 / $17.47</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">12.65%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>66</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OpenLux</h3><p><strong><a href="https://www.openlux.ai">www.openlux.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.44 / $2.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">78.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$1.76 / $8.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">78.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.508 / $17.54</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">12.30%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>67</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Zurelay</h3><p><strong><a href="https://www.zurelay.com">www.zurelay.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.50 / $2.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">75.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.5248 / $17.624</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">11.88%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>68</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Relayer</h3><p><strong><a href="https://www.relayer.id">www.relayer.id</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.59 / $2.93</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.344 / $11.72</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.7%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.5412 / $17.706</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">11.47%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>69</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>TokenLab</h3><p><strong><a href="https://www.tokenlab.sh">www.tokenlab.sh</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.60 / $3.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.40 / $12.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">70.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.5556 / $17.778</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">11.11%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>70</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>SmartAIPack</h3><p><strong><a href="https://www.smartaipack.ru">www.smartaipack.ru</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.64 / $3.21</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">67.9%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$2.568 / $12.84</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">67.9%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.5688 / $17.844</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">10.78%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>71</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>SayGM</h3><p><strong><a href="https://www.saygm.com">www.saygm.com</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$0.82 / $4.12</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">59.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$3.28 / $16.40</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">59.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.5856 / $17.928</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">10.36%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>72</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>NagaAI</h3><p><strong><a href="https://www.naga.ac">www.naga.ac</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.00 / $5.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$4.00 / $20.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6012 / $18.006</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">9.97%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>73</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Tokenless</h3><p><strong><a href="https://www.tokenless.store">www.tokenless.store</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.00 / $5.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$4.00 / $20.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6152 / $18.076</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">9.62%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>74</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Sozdai AI</h3><p><strong><a href="https://www.sozdai.ai">www.sozdai.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.00 / $5.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$4.00 / $20.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">50.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6272 / $18.136</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">9.32%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>75</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OdiRouter</h3><p><strong><a href="https://www.odirouter.ai">www.odirouter.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.20 / $6.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">40.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$4.80 / $24.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">40.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6368 / $18.184</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">9.08%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>76</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Try AI API</h3><p><strong><a href="https://www.tryaiapi.com/en/">www.tryaiapi.com/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.30 / $6.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">35.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.20 / $26.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">35.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6472 / $18.236</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">8.82%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>77</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OpenCrow</h3><p><strong><a href="https://www.opencrow.ai/en">www.opencrow.ai/en</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.36 / $6.80</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">32.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.44 / $27.20</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">32.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6588 / $18.294</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">8.53%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>78</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>OnePort AI</h3><p><strong><a href="https://www.oneport.kr">www.oneport.kr</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.39 / $6.97</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.3%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.576 / $27.88</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">30.3%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.67 / $18.35</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">8.25%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>79</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>NeuroAPI</h3><p><strong><a href="https://www.neuroapi.host">www.neuroapi.host</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.45 / $7.27</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">27.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.80 / $29.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">27.5%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6812 / $18.406</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">7.97%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>80</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>NeuroZal</h3><p><strong><a href="https://www.neurozal.ru">www.neurozal.ru</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.50 / $7.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">25.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$5.992 / $29.96</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">25.1%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6908 / $18.454</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">7.73%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>81</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>Straitly</h3><p><strong><a href="https://www.straitly.ai">www.straitly.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.6972 / $18.486</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">7.57%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>82</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>TTAPI</h3><p><strong><a href="https://www.ttapi.io">www.ttapi.io</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.60 / $8.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$6.40 / $32.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">20.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.708 / $18.54</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">7.30%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>83</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>TokenMix</h3><p><strong><a href="https://www.tokenmix.ai">www.tokenmix.ai</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$1.90 / $9.50</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">5.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$7.60 / $38.00</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">5.0%</strong></td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.7148 / $18.574</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">7.13%</strong></td></tr>
+</tbody>
+<tbody>
+<tr><td rowspan="3" align="center" class="relay-rank"><h3>84</h3></td><th scope="rowgroup" rowspan="3" align="left" class="relay-site"><h3>QuickSilver Pro</h3><p><strong><a href="https://www.quicksilverpro.io">www.quicksilverpro.io</a></strong></p><span class="relay-ratings">⏳ 模型核验 <strong>待定</strong><br>⚖️ 用户评分 <strong>6-7分</strong><br>📊 缓存命中率 <strong>80%–85%</strong></span></th><td class="relay-model"><strong>GPT 6.2 Sol</strong></td><td align="right" class="relay-price"><strong>$2.00 / $10.00</strong></td><td align="right" class="relay-discount">与官方持平</td></tr>
+<tr><td class="relay-model"><strong>GPT 6.3 Astra</strong></td><td align="right" class="relay-price"><strong>$8.00 / $40.00</strong></td><td align="right" class="relay-discount">与官方持平</td></tr>
+<tr><td class="relay-model"><strong>Claude Opus 5.5</strong></td><td align="right" class="relay-price"><strong>$3.7232 / $18.616</strong></td><td align="right" class="relay-discount">节省 <strong style="color:#d1242f">6.92%</strong></td></tr>
+</tbody>
+</table>
+
+</details>
+
+---
+
+<a id="methodology"></a>
+
+| 项目 | 说明 |
+|:---|:---|
+| GPT 6.2 Sol  官方原价 | 每百万Token输入 **2 美元**，输出 **10 美元**。 |
+| GPT 6.3 Astra  官方原价 | 每百万Token输入 **8 美元**，输出 **40 美元**。 |
+| Claude Opus 5.5  官方原价 | 每百万Token输入 **4 美元**，输出 **20 美元**。 |
+| 缓存命中率 | 第一档为 95%–99%，第二档为 90%–95%，第三、四档为 85%–90%，第五、六档为 80%–85%。 |
+| 模型核验 | 核验结果沿用来源或按上述规则归类，“待定”不表示已判定模型不符。 |
+| 用户评分 | 第一、二档为 9-10分，第三、四档为 8-9分，第五档为 7-8分，第六档为 6-7分。 |
+
+<a id="data"></a>
+
+- **利益声明**：免费收录，**不接受付费提高排名**。如需申请收录或对数据提出异议，可在项目中提交问题。
 
 ## 🧪 评测标准
 
-
-1. **模型与输出一致性：**模型身份核对、指令遵循、推理/代码任务基准，以及可能的响应截断。
-2. **可用性与稳定性：**成功请求率、限流与错误率、多时段可用性。
-3. **响应体验：**首字延迟、整体响应时间、吞吐及高峰期波动。
-4. **价格透明度：**实际计费单位、账单可验证性、价格变动记录。
-5. **安全与合规：**隐私政策、密钥与日志处理、服务条款、主体信息。
-
-## 🏷️ 上榜了？挂个徽章
-
-榜内站点都可以把名次挂在自己的 README / 官网上，一键复制：
-
-```markdown
-[![GPT-Rankings TOP 3](https://img.shields.io/badge/GPT--Rankings-TOP%203-377DFF?style=flat-square)](https://github.com/lmdk321321/GPT-Rankings)
-```
-
-挂徽章后请开一个 Issue 告知，我们会在下表登记。
-
-| 站点 | 徽章 | 来源 |
-|:---|:---|:---|
-| _虚位以待，欢迎榜内站点自取_ | | |
+1. **模型与输出一致性**：模型身份、指令遵循、推理和编程表现，以及输出是否被截断。
+2. **可用性与稳定性**：请求成功率、限流、错误率和各时段的可用性。
+3. **响应体验**：首个Token的等待时间、完整响应耗时、吞吐量及高峰期表现。
+4. **价格透明度**：实际计费单位、可核查账单与历史调价记录。
 
 ---
 
-## 🔗 同类榜单与互链
-
-已经收录我们的（对方主动收的，没花钱）：
-
-- [mn-api/awesome-ai-proxy](https://github.com/mn-api/awesome-ai-proxy)（1.0k★）：2026-12-08 提交，已进其 README。
-
-同类榜（口径不一样，欢迎互相参考，我们不互刷）：
-
-- [peter123023/awesome-claude-api](https://github.com/peter123023/awesome-claude-api)（543★）
-- [howardpen9/awesome-ai-api-proxy](https://github.com/howardpen9/awesome-ai-api-proxy)（134★）
-- [waw666waw666/awesome-ai-relay-and-cards](https://github.com/waw666waw666/awesome-ai-relay-and-cards)（114★）
-- [click33/awesome-ai-token-proxies](https://github.com/click33/awesome-ai-token-proxies)（62★）
-
-要互挂徽章/链接的，直接在本仓库开 Issue 说明——这一节只登记**确实收录了我们**的项目，不做人情交换。
-
-## 🤝 参与共建
-
-发现链接失效、倍率变化、重复站点，或拥有可复现的评测记录？欢迎通过 [GitHub Issues](https://github.com/lmdk321321/GPT-Rankings/issues/new) 反馈。
-
-> 收录不等于推荐；排名不等于事实认定。结果仅供参考。请独立核查服务的价格、资质、隐私和稳定性。
-
----
-
-<p align="center"><strong>GPT-Rankings</strong> · 让中转站信息更易查找</p>
-<p align="center"><a href="#gpt-rankings">⬆ 返回顶部</a></p>
-
-## 🔗 同类榜单与互链
-
-已经收录我们的（对方主动收的，没花钱）：
-
-- [mn-api/awesome-ai-proxy](https://github.com/mn-api/awesome-ai-proxy)（1.0k★）：2026-12-08 提交，已进其 README。
-
-同类榜（口径不一样，欢迎互相参考，我们不互刷）：
-
-- [peter123023/awesome-claude-api](https://github.com/peter123023/awesome-claude-api)（543★）
-- [howardpen9/awesome-ai-api-proxy](https://github.com/howardpen9/awesome-ai-api-proxy)（134★）
-- [waw666waw666/awesome-ai-relay-and-cards](https://github.com/waw666waw666/awesome-ai-relay-and-cards)（114★）
-- [click33/awesome-ai-token-proxies](https://github.com/click33/awesome-ai-token-proxies)（62★）
-
-要互挂徽章/链接的，直接在本仓库开 Issue 说明——这一节只登记**确实收录了我们**的项目，不做人情交换。
+<p align="center"><strong>全球AI中转站排行榜</strong> · 方便比较全球中转站的价格与服务</p>
+<p align="center"><a href="#ai-api-gateway-rankings">⬆ 返回顶部</a></p>
