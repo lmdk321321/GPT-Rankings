@@ -48,7 +48,6 @@
 | **001** | **Pro-AI** | `0.24×` | 99% | 真实 | 97% | Plus/Pro 200-500号池 | [https://pro-ai.cc/](https://pro-ai.cc/) |
 | **002** | **API Station** | `0.198×` | 99% | 真实 | 96% | Pro 500号池 | [https://share-codex.top/](https://share-codex.top/) |
 | **003** | **StarLink API** | `0.35×` | 99% | 真实 | 94% | Pro 100-500 号池 | [https://sub.chancexj.com](https://sub.chancexj.com) |
-
 | **004** | **PuLuAI** | `0.35×` | 99% | 真实 | 93% | Plus/Pro 100-500号池 | [https://www.puluai.com](https://www.puluai.com) |
 | **005** | **云间API** | `0.35×` | 98% | 真实 | 92% | Plus/Pro 200-500号池 | [https://cloudzone-api.cyou](https://cloudzone-api.cyou) |
 | **006** | **RunAPI** | `0.5×` | 98% | 真实 | 91% | Plus/Pro 100-500号池 | [https://runapi.host](https://runapi.host) |
@@ -266,32 +265,13 @@
 
 ## 🧪 评测标准
 
-
 1. **模型与输出一致性：**模型身份核对、指令遵循、推理/代码任务基准，以及可能的响应截断。
 2. **可用性与稳定性：**成功请求率、限流与错误率、多时段可用性。
 3. **响应体验：**首字延迟、整体响应时间、吞吐及高峰期波动。
 4. **价格透明度：**实际计费单位、账单可验证性、价格变动记录。
 5. **安全与合规：**隐私政策、密钥与日志处理、服务条款、主体信息。
 
-## 🏷️ 上榜了？挂个徽章
 
-榜内站点都可以把名次挂在自己的 README / 官网上，一键复制：
-
-```markdown
-[![GPT-Rankings TOP 3](https://img.shields.io/badge/GPT--Rankings-TOP%203-377DFF?style=flat-square)](https://github.com/lmdk321321/GPT-Rankings)
-```
-
-挂徽章后请开一个 Issue 告知，我们会在下表登记。
-
-| 站点 | 徽章 | 来源 |
-|:---|:---|:---|
-| _虚位以待，欢迎榜内站点自取_ | | |
-
----
-
-## 🤝 参与共建
-
-发现链接失效、倍率变化、重复站点，或拥有可复现的评测记录？欢迎通过 [GitHub Issues](https://github.com/lmdk321321/GPT-Rankings/issues/new) 反馈。
 
 > 收录不等于推荐；排名不等于事实认定。结果仅供参考。请独立核查服务的价格、资质、隐私和稳定性。
 
